@@ -27,7 +27,7 @@ The dashboard helps track revenue, profit, inventory, customer behavior, and ope
 
 ## 📷 Dashboard Preview
 
-![Dashboard Preview](D:\aymen_projecut\PRO11\Jarer.png )
+![Dashboard Preview]("D:\aymen_projecut\PRO11\Jarer.png" )
 
 ---
 
