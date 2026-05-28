@@ -1,0 +1,501 @@
+Employee_ID,First_Name,Last_Name,Email,Phone,Date_of_Birth,Gender,Department,Job_Title,Hire_Date,Salary,Education_Level,Years_of_Experience,Store_Location,Manager_ID,Performance_Rating,Is_Active,Nationality
+EMP-1001,Robert,Johnson,emp1001@jarir.com.sa,551416410,11/12/1999,Male,Logistics,Transport Manager,12/4/2016,29977.49,Bachelor,6,Riyadh - Granada,EMP-1460,4.6,TRUE,Indian
+EMP-1002,Thomas,Al-Farsi,emp1002@jarir.com.sa,556714882,5/29/2009,Female,Customer Service,Customer Service Rep,12/11/2024,29398.3,Diploma,10,Abha - Al Saada,EMP-1131,3.4,TRUE,Filipino
+EMP-1003,Nora,Al-Shehri,emp1003@jarir.com.sa,526642672,1/17/2005,Male,Logistics,Logistics Coordinator,10/14/2023,25297.89,High School,14,Jeddah - Red Sea Mall,EMP-1209,4.3,TRUE,Egyptian
+EMP-1004,Sultan,Brown,emp1004@jarir.com.sa,557752993,10/15/1975,Male,Marketing,Brand Manager,11/12/2019,15491.07,Master,20,Medina - Quba,EMP-1282,4.7,FALSE,Pakistani
+EMP-1005,Omar,Williams,emp1005@jarir.com.sa,547994590,3/29/1995,Male,Marketing,Brand Manager,1/17/2022,44987.23,Diploma,11,Riyadh - Olaya,EMP-1302,2.6,TRUE,Saudi
+EMP-1006,Daniel,Al-Shehri,emp1006@jarir.com.sa,516106244,2/2/1977,Male,Marketing,Brand Manager,5/5/2023,32569.24,Diploma,21,Abha - Al Saada,EMP-1207,2.6,TRUE,Jordanian
+EMP-1007,William,Al-Rashid,emp1007@jarir.com.sa,583355963,9/17/2014,Male,Human Resources,HR Specialist,3/14/2023,10197.02,Diploma,20,Jeddah - Red Sea Mall,EMP-1072,4,TRUE,Saudi
+EMP-1008,James,Jones,emp1008@jarir.com.sa,536655348,2/11/1998,Male,IT Support,IT Manager,2/11/2021,27955.72,High School,5,Jeddah - Tahlia,EMP-1333,3.9,FALSE,Saudi
+EMP-1009,Richard,Williams,emp1009@jarir.com.sa,577532139,8/8/2015,Female,Human Resources,Training Coordinator,2/4/2024,4364.51,Diploma,25,Riyadh - Granada,EMP-1135,4.6,TRUE,Indian
+EMP-1010,Nora,Al-Shehri,emp1010@jarir.com.sa,555651330,11/16/2009,Male,Logistics,Transport Manager,1/18/2015,5559.39,Diploma,0,Tabuk - Prince Fahd,EMP-1135,2.6,TRUE,Pakistani
+EMP-1011,Mohammed,Johnson,emp1011@jarir.com.sa,539409194,10/5/1992,Male,Marketing,Digital Marketing Manager,1/26/2022,33244.8,Bachelor,15,Riyadh - Granada,EMP-1154,3.8,TRUE,Saudi
+EMP-1012,Khalid,Brown,emp1012@jarir.com.sa,553929250,1/27/1997,Female,Logistics,Logistics Coordinator,1/24/2022,28462.31,Diploma,21,Dammam - Al Faisaliyah,EMP-1481,4.7,TRUE,Pakistani
+EMP-1013,Thomas,Khan,emp1013@jarir.com.sa,537162686,6/10/1989,Female,Inventory,Stock Controller,1/25/2021,43388.35,Diploma,5,Tabuk - Prince Fahd,EMP-1082,3.7,TRUE,Saudi
+EMP-1014,Aisha,Al-Dosari,emp1014@jarir.com.sa,543075774,7/26/2015,Male,Inventory,Warehouse Supervisor,1/22/2015,29608.39,Diploma,9,Medina - Quba,EMP-1059,2.8,TRUE,Pakistani
+EMP-1015,Aisha,Al-Shehri,emp1015@jarir.com.sa,517495328,12/30/1986,Female,Sales,Senior Sales Associate,3/1/2024,24783.22,Master,12,Jeddah - Red Sea Mall,EMP-1135,4.7,TRUE,Indian
+EMP-1016,Nora,Al-Hassan,emp1016@jarir.com.sa,530392996,7/19/2018,Male,Human Resources,HR Specialist,1/2/2023,33031.66,PhD,22,Tabuk - Prince Fahd,EMP-1163,5,TRUE,Saudi
+EMP-1017,Hassan,Rodriguez,emp1017@jarir.com.sa,575165266,4/29/2009,Female,Logistics,Logistics Coordinator,2/1/2021,23110.35,Master,16,Buraidah - Al Nakheel,EMP-1045,4.5,TRUE,Pakistani
+EMP-1018,Aisha,Brown,emp1018@jarir.com.sa,567666493,9/28/1983,Male,Logistics,Delivery Supervisor,2/18/2023,40368.87,Bachelor,24,Medina - Quba,EMP-1133,4.1,FALSE,Indian
+EMP-1019,Ahmed,Williams,emp1019@jarir.com.sa,510280748,4/3/1994,Female,Customer Service,Customer Service Rep,12/25/2020,26525.96,High School,5,Tabuk - Prince Fahd,EMP-1328,3.4,FALSE,Saudi
+EMP-1020,John,Khan,emp1020@jarir.com.sa,530516892,6/19/1971,Male,IT Support,Network Engineer,3/26/2025,27682.14,PhD,24,Buraidah - Al Nakheel,EMP-1446,4.9,TRUE,Filipino
+EMP-1021,James,Khan,emp1021@jarir.com.sa,580925508,11/7/1986,Female,IT Support,IT Manager,12/8/2023,34588.62,High School,25,Dammam - Al Faisaliyah,EMP-1215,4.6,TRUE,Saudi
+EMP-1022,Reem,Al-Qahtani,emp1022@jarir.com.sa,582538817,1/6/1993,Female,Quality Assurance,Quality Analyst,5/5/2021,28665.27,Master,0,Taif - Al Hawiyah,EMP-1302,3.8,TRUE,Filipino
+EMP-1023,James,Al-Ahmadi,emp1023@jarir.com.sa,520127241,1/5/1983,Male,Management,Operations Director,5/23/2024,14151.96,Diploma,17,Abha - Al Saada,EMP-1480,3.2,TRUE,Pakistani
+EMP-1024,James,Miller,emp1024@jarir.com.sa,580732215,8/27/1975,Male,IT Support,Network Engineer,11/3/2019,28970.8,Diploma,12,Tabuk - Prince Fahd,EMP-1123,2.6,TRUE,Saudi
+EMP-1025,Robert,Al-Harbi,emp1025@jarir.com.sa,588603225,5/22/1975,Male,IT Support,Network Engineer,9/15/2020,40365.38,Diploma,3,Mecca - Al Aziziyah,EMP-1136,4.4,TRUE,Filipino
+EMP-1026,Abdullah,Jones,emp1026@jarir.com.sa,579590469,11/11/1971,Male,Customer Service,Service Manager,7/9/2017,37345.96,High School,21,Mecca - Al Aziziyah,EMP-1218,4.3,TRUE,Filipino
+EMP-1027,Michael,Khan,emp1027@jarir.com.sa,592887330,8/16/1994,Male,Logistics,Logistics Coordinator,1/3/2025,4569.75,Master,14,Dammam - Al Faisaliyah,EMP-1211,2.9,TRUE,Saudi
+EMP-1028,Yasser,Al-Bishi,emp1028@jarir.com.sa,561827069,5/4/1983,Female,Management,Operations Director,11/3/2018,30294,Master,22,Riyadh - Granada,EMP-1178,4.4,TRUE,Jordanian
+EMP-1029,Hassan,Miller,emp1029@jarir.com.sa,596196233,8/30/2000,Male,Sales,Senior Sales Associate,3/1/2018,29274.63,Bachelor,23,Taif - Al Hawiyah,EMP-1272,3.7,TRUE,Saudi
+EMP-1030,Khalid,Al-Zahrani,emp1030@jarir.com.sa,533383273,8/30/2013,Male,Quality Assurance,Quality Analyst,8/23/2022,42123.05,Diploma,22,Medina - Quba,EMP-1066,4,TRUE,Saudi
+EMP-1031,Nora,Garcia,emp1031@jarir.com.sa,566717788,5/5/1978,Female,Customer Service,Customer Support Lead,7/27/2015,22226.58,Master,16,Taif - Al Hawiyah,EMP-1410,2.5,TRUE,Filipino
+EMP-1032,Reem,Jones,emp1032@jarir.com.sa,534844298,11/19/1980,Male,Quality Assurance,Quality Analyst,8/10/2023,10651.02,Diploma,17,Dammam - Al Faisaliyah,EMP-1027,4.5,TRUE,Indian
+EMP-1033,Thomas,Al-Harbi,emp1033@jarir.com.sa,592951244,5/2/1979,Male,Finance,Financial Analyst,8/10/2021,33498.75,Diploma,18,Abha - Al Saada,EMP-1135,2.7,TRUE,Saudi
+EMP-1034,Rana,Al-Dosari,emp1034@jarir.com.sa,539107549,6/2/2003,Male,Inventory,Stock Controller,8/27/2017,18048.16,Diploma,14,Tabuk - Prince Fahd,EMP-1135,4.1,TRUE,Saudi
+EMP-1035,Nora,Smith,emp1035@jarir.com.sa,552437493,7/30/1982,Male,Human Resources,Training Coordinator,3/16/2017,5979.6,PhD,18,Taif - Al Hawiyah,EMP-1263,4.9,TRUE,Saudi
+EMP-1036,Abdullah,Johnson,emp1036@jarir.com.sa,552247271,11/8/1992,Female,Inventory,Stock Controller,9/19/2016,27048.25,Diploma,9,Riyadh - Granada,EMP-1380,3.9,TRUE,Saudi
+EMP-1037,Khalid,Al-Otaibi,emp1037@jarir.com.sa,520758057,12/25/2001,Female,Customer Service,Service Manager,9/4/2024,12214.64,Bachelor,25,Tabuk - Prince Fahd,EMP-1039,4.9,TRUE,Saudi
+EMP-1038,Fatima,Al-Ahmadi,emp1038@jarir.com.sa,521449070,7/11/1991,Male,Logistics,Delivery Supervisor,9/14/2021,23150.69,Master,17,Jeddah - Red Sea Mall,EMP-1085,2.6,TRUE,Saudi
+EMP-1039,Hassan,Al-Hassan,emp1039@jarir.com.sa,513713340,11/8/1993,Female,Management,Operations Director,9/16/2020,12280.88,Bachelor,24,Taif - Al Hawiyah,EMP-1337,3.6,TRUE,Pakistani
+EMP-1040,Thomas,Al-Rashid,emp1040@jarir.com.sa,577263552,7/8/1986,Male,Inventory,Stock Controller,8/18/2018,35114.74,High School,0,Jeddah - Red Sea Mall,EMP-1376,2.8,FALSE,Filipino
+EMP-1041,Reem,Al-Hassan,emp1041@jarir.com.sa,513999951,4/4/2012,Male,Customer Service,Service Manager,6/20/2024,30957.91,High School,1,Buraidah - Al Nakheel,EMP-1135,3,FALSE,Saudi
+EMP-1042,James,Al-Farsi,emp1042@jarir.com.sa,522846788,3/12/1996,Female,Human Resources,HR Manager,7/14/2024,5131.12,Bachelor,6,Riyadh - Olaya,EMP-1232,3.2,TRUE,Saudi
+EMP-1043,Hassan,Khan,emp1043@jarir.com.sa,534566813,9/12/2014,Female,Inventory,Warehouse Supervisor,8/16/2019,21874.94,High School,15,Abha - Al Saada,EMP-1469,3.7,TRUE,Jordanian
+EMP-1044,Robert,Miller,emp1044@jarir.com.sa,511912622,12/2/1980,Male,Management,General Manager,11/3/2018,8163.3,Master,4,Khobar - Corniche,EMP-1041,4.8,FALSE,Jordanian
+EMP-1045,Huda,Al-Ghamdi,emp1045@jarir.com.sa,572359002,12/29/2018,Male,Logistics,Logistics Coordinator,5/30/2018,29752.67,High School,2,Taif - Al Hawiyah,EMP-1021,3,TRUE,Egyptian
+EMP-1046,Ali,Williams,emp1046@jarir.com.sa,543758892,7/12/1995,Male,Finance,Accountant,6/11/2019,35602.39,High School,7,Medina - Quba,EMP-1171,2.7,TRUE,Jordanian
+EMP-1047,Rana,Al-Zahrani,emp1047@jarir.com.sa,552752589,9/2/2007,Male,Customer Service,Customer Support Lead,7/1/2023,22903.09,Bachelor,12,Abha - Al Saada,EMP-1188,4.1,TRUE,Saudi
+EMP-1048,Faisal,Al-Mutairi,emp1048@jarir.com.sa,565984360,6/15/2017,Female,IT Support,IT Technician,7/28/2024,19379.18,High School,1,Riyadh - Olaya,EMP-1159,2.5,TRUE,Pakistani
+EMP-1049,Omar,Williams,emp1049@jarir.com.sa,528025063,3/21/1997,Male,Human Resources,HR Specialist,10/14/2016,30341.41,Bachelor,10,Taif - Al Hawiyah,EMP-1023,4,TRUE,Filipino
+EMP-1050,Sarah,Al-Malki,emp1050@jarir.com.sa,573104960,6/11/2011,Male,Logistics,Transport Manager,3/28/2022,12028.11,PhD,19,Buraidah - Al Nakheel,EMP-1367,4.5,FALSE,Jordanian
+EMP-1051,Lama,Al-Dosari,emp1051@jarir.com.sa,522223671,1/21/1994,Female,Management,General Manager,4/16/2023,29461.84,PhD,4,Khobar - Corniche,EMP-1045,2.7,FALSE,Pakistani
+EMP-1052,Lama,Garcia,emp1052@jarir.com.sa,522273230,2/8/1980,Female,Sales,Sales Manager,7/8/2017,28800.79,Diploma,11,Dammam - Al Faisaliyah,EMP-1227,4.1,FALSE,Saudi
+EMP-1053,Nora,Khan,emp1053@jarir.com.sa,552767426,1/6/1995,Male,Marketing,Marketing Specialist,9/15/2015,10609.93,Master,4,Riyadh - Olaya,EMP-1337,4.5,TRUE,Indian
+EMP-1054,Lama,Al-Farsi,emp1054@jarir.com.sa,531291122,2/20/1997,Female,Marketing,Marketing Coordinator,3/21/2018,26865.84,Bachelor,10,Jeddah - Tahlia,EMP-1322,3.5,FALSE,Saudi
+EMP-1055,Charles,Al-Saud,emp1055@jarir.com.sa,535677315,10/26/1980,Male,Finance,Finance Manager,12/31/2022,6509.42,Master,14,Mecca - Al Aziziyah,EMP-1166,4.9,TRUE,Filipino
+EMP-1056,Reem,Al-Harbi,emp1056@jarir.com.sa,516210327,11/11/2017,Male,Quality Assurance,QA Inspector,12/10/2023,29038.11,PhD,6,Medina - Quba,EMP-1198,4.7,TRUE,Jordanian
+EMP-1057,Daniel,Johnson,emp1057@jarir.com.sa,530493225,8/12/1979,Female,Sales,Key Account Manager,9/21/2019,43996.69,Master,18,Taif - Al Hawiyah,EMP-1136,4.7,TRUE,Egyptian
+EMP-1058,Faisal,Al-Harbi,emp1058@jarir.com.sa,577474466,6/26/1989,Male,Marketing,Marketing Coordinator,5/25/2017,11166.23,Bachelor,24,Tabuk - Prince Fahd,EMP-1320,2.9,TRUE,Indian
+EMP-1059,David,Al-Malki,emp1059@jarir.com.sa,555569281,5/15/1977,Female,Finance,Payroll Specialist,10/25/2015,6614.47,Diploma,22,Riyadh - Granada,EMP-1066,4.7,TRUE,Egyptian
+EMP-1060,Aisha,Al-Dosari,emp1060@jarir.com.sa,544186084,6/10/2005,Female,Logistics,Transport Manager,3/18/2025,9411.18,Bachelor,20,Dammam - Al Faisaliyah,EMP-1239,4.9,TRUE,Saudi
+EMP-1061,Thomas,Al-Shehri,emp1061@jarir.com.sa,553467621,10/27/2009,Male,Human Resources,Training Coordinator,4/25/2022,27694.72,Diploma,18,Dammam - Al Faisaliyah,EMP-1042,3.8,TRUE,Egyptian
+EMP-1062,Sarah,Al-Zahrani,emp1062@jarir.com.sa,521835015,7/17/2017,Male,Finance,Financial Analyst,11/20/2022,10532.79,Master,5,Mecca - Al Aziziyah,EMP-1194,4.6,FALSE,Jordanian
+EMP-1063,Huda,Davis,emp1063@jarir.com.sa,567005004,3/11/1978,Male,Customer Service,Customer Support Lead,5/31/2022,19434.99,PhD,9,Jeddah - Tahlia,EMP-1478,4.7,TRUE,Saudi
+EMP-1064,Yasser,Al-Zahrani,emp1064@jarir.com.sa,572107426,5/14/1978,Male,Customer Service,Customer Support Lead,10/4/2021,32222.28,Diploma,19,Jeddah - Red Sea Mall,EMP-1396,3.6,TRUE,Indian
+EMP-1065,Richard,Smith,emp1065@jarir.com.sa,530857880,9/26/1990,Male,Marketing,Marketing Specialist,8/21/2021,11871.38,High School,4,Abha - Al Saada,EMP-1313,4.2,TRUE,Jordanian
+EMP-1066,William,Al-Otaibi,emp1066@jarir.com.sa,558612272,6/21/2013,Female,Marketing,Digital Marketing Manager,10/7/2022,23638.82,Diploma,16,Medina - Quba,EMP-1008,3.2,TRUE,Filipino
+EMP-1067,Charles,Williams,emp1067@jarir.com.sa,569429924,12/6/1998,Male,IT Support,Network Engineer,11/1/2019,32191.25,High School,0,Khobar - Corniche,EMP-1412,4.1,TRUE,Indian
+EMP-1068,Rana,Garcia,emp1068@jarir.com.sa,522293169,11/14/2010,Male,Sales,Sales Representative,1/5/2016,31368.29,High School,19,Abha - Al Saada,EMP-1026,3.6,TRUE,Egyptian
+EMP-1069,Daniel,Brown,emp1069@jarir.com.sa,572779177,8/2/2004,Female,Human Resources,HR Manager,3/14/2023,24343.84,Master,8,Jeddah - Tahlia,EMP-1289,3.5,TRUE,Saudi
+EMP-1070,Faisal,Al-Zahrani,emp1070@jarir.com.sa,532972700,2/20/1995,Female,Quality Assurance,QA Inspector,5/14/2020,11397.68,PhD,7,Mecca - Al Aziziyah,EMP-1135,4.4,TRUE,Saudi
+EMP-1071,Khalid,Garcia,emp1071@jarir.com.sa,566478327,10/14/2004,Male,Quality Assurance,Quality Analyst,10/13/2019,38806.57,Master,23,Medina - Quba,EMP-1495,3.3,FALSE,Pakistani
+EMP-1072,John,Khan,emp1072@jarir.com.sa,562158530,5/27/1992,Female,Marketing,Brand Manager,7/28/2015,17117.04,PhD,9,Khobar - Corniche,EMP-1252,4,FALSE,Egyptian
+EMP-1073,Mohammed,Al-Mutairi,emp1073@jarir.com.sa,563408774,1/6/2007,Female,Marketing,Marketing Specialist,12/23/2017,29035.12,Master,2,Riyadh - Olaya,EMP-1112,3.3,FALSE,Saudi
+EMP-1074,Reem,Williams,emp1074@jarir.com.sa,522412393,12/10/1973,Male,Quality Assurance,Quality Analyst,5/16/2018,8698.05,Master,11,Tabuk - Prince Fahd,EMP-1423,4.1,TRUE,Saudi
+EMP-1075,Dana,Al-Farsi,emp1075@jarir.com.sa,522508486,1/27/2016,Female,Sales,Senior Sales Associate,12/14/2016,24733.07,PhD,10,Dammam - Al Faisaliyah,EMP-1135,2.8,TRUE,Saudi
+EMP-1076,Rana,Smith,emp1076@jarir.com.sa,518048337,9/19/1985,Male,Human Resources,Training Coordinator,10/1/2016,14764.54,Bachelor,19,Taif - Al Hawiyah,EMP-1450,4.8,TRUE,Saudi
+EMP-1077,Ali,Al-Ghamdi,emp1077@jarir.com.sa,555280691,6/12/1997,Male,Quality Assurance,Compliance Officer,4/20/2024,34755.24,Bachelor,4,Riyadh - Olaya,EMP-1454,3.9,TRUE,Indian
+EMP-1078,Faisal,Khan,emp1078@jarir.com.sa,596181731,5/30/1991,Male,Marketing,Brand Manager,3/3/2016,36282.94,Bachelor,4,Jeddah - Tahlia,EMP-1381,4.3,TRUE,Filipino
+EMP-1079,Daniel,Smith,emp1079@jarir.com.sa,542107060,5/14/1977,Male,Marketing,Marketing Specialist,12/8/2023,12021.49,PhD,21,Riyadh - Olaya,EMP-1269,3.1,TRUE,Jordanian
+EMP-1080,Thomas,Al-Ghamdi,emp1080@jarir.com.sa,522961217,12/28/1975,Male,Management,General Manager,7/9/2019,5876.7,Diploma,4,Riyadh - Olaya,EMP-1126,4.3,FALSE,Saudi
+EMP-1081,Daniel,Al-Ghamdi,emp1081@jarir.com.sa,549175817,2/21/2000,Female,Finance,Financial Analyst,4/10/2016,7977.25,Bachelor,25,Jeddah - Red Sea Mall,EMP-1110,4.1,TRUE,Pakistani
+EMP-1082,James,Al-Malki,emp1082@jarir.com.sa,526580689,4/25/1982,Female,Quality Assurance,QA Inspector,2/16/2019,38772.01,Master,17,Taif - Al Hawiyah,EMP-1202,3.2,TRUE,Indian
+EMP-1083,Aisha,Khan,emp1083@jarir.com.sa,575510906,1/18/1970,Female,IT Support,IT Technician,11/29/2020,11307.7,Bachelor,7,Medina - Quba,EMP-1135,4.3,TRUE,Filipino
+EMP-1084,Thomas,Al-Mutairi,emp1084@jarir.com.sa,519434534,4/13/1972,Male,Customer Service,Service Manager,5/28/2017,10250.07,High School,11,Taif - Al Hawiyah,EMP-1436,3.3,TRUE,Saudi
+EMP-1085,Thomas,Al-Saud,emp1085@jarir.com.sa,593315096,9/25/1976,Female,Customer Service,Customer Support Lead,2/5/2019,19235.27,Diploma,25,Riyadh - Olaya,EMP-1493,2.6,TRUE,Saudi
+EMP-1086,Khalid,Miller,emp1086@jarir.com.sa,594612945,3/9/1992,Male,Marketing,Marketing Coordinator,6/10/2019,16851.56,PhD,9,Mecca - Al Aziziyah,EMP-1387,3.8,TRUE,Jordanian
+EMP-1087,Ahmed,Al-Hassan,emp1087@jarir.com.sa,564267245,3/12/2005,Female,Quality Assurance,Compliance Officer,9/3/2016,5653.06,Bachelor,21,Riyadh - Granada,EMP-1172,3.2,TRUE,Filipino
+EMP-1088,Robert,Al-Harbi,emp1088@jarir.com.sa,554333624,5/19/2000,Female,Sales,Sales Manager,12/10/2015,13364.8,High School,21,Medina - Quba,EMP-1135,4.7,TRUE,Filipino
+EMP-1089,Charles,Al-Qahtani,emp1089@jarir.com.sa,582354615,11/5/1998,Female,Human Resources,HR Specialist,9/30/2020,37444.62,PhD,15,Jeddah - Red Sea Mall,EMP-1095,3.9,TRUE,Saudi
+EMP-1090,Aisha,Al-Ghamdi,emp1090@jarir.com.sa,517276859,6/29/1982,Female,Customer Service,Service Manager,7/12/2022,27240.35,Master,8,Buraidah - Al Nakheel,EMP-1166,4,TRUE,Saudi
+EMP-1091,Lama,Al-Ahmadi,emp1091@jarir.com.sa,511518025,7/17/1997,Female,Customer Service,Customer Support Lead,1/22/2018,27531.26,High School,17,Buraidah - Al Nakheel,EMP-1489,2.8,TRUE,Saudi
+EMP-1092,Omar,Al-Mutairi,emp1092@jarir.com.sa,553645218,3/14/2004,Male,Logistics,Logistics Coordinator,3/28/2017,6346.92,PhD,4,Riyadh - Olaya,EMP-1456,3,FALSE,Jordanian
+EMP-1093,Richard,Al-Ghamdi,emp1093@jarir.com.sa,525367070,7/27/1983,Male,Customer Service,Customer Service Rep,5/2/2015,23446.92,Diploma,17,Medina - Quba,EMP-1431,3.2,TRUE,Egyptian
+EMP-1094,Yasser,Al-Qahtani,emp1094@jarir.com.sa,577652961,8/21/1998,Male,Inventory,Stock Controller,1/13/2022,38328.09,Diploma,17,Jeddah - Tahlia,EMP-1274,3.2,FALSE,Saudi
+EMP-1095,Huda,Al-Ghamdi,emp1095@jarir.com.sa,566510226,1/7/1993,Male,Sales,Senior Sales Associate,7/23/2019,38674.61,Master,7,Jeddah - Tahlia,EMP-1299,3.5,TRUE,Indian
+EMP-1096,Ali,Al-Malki,emp1096@jarir.com.sa,575396611,5/8/1990,Female,Marketing,Digital Marketing Manager,6/26/2023,17297.22,Bachelor,21,Khobar - Corniche,EMP-1153,2.9,TRUE,Saudi
+EMP-1097,James,Al-Rashid,emp1097@jarir.com.sa,592767634,12/25/1970,Female,Logistics,Transport Manager,9/14/2020,42023.47,High School,13,Dammam - Al Faisaliyah,EMP-1135,4.6,TRUE,Egyptian
+EMP-1098,Daniel,Al-Hassan,emp1098@jarir.com.sa,539960399,1/30/1978,Male,Customer Service,Customer Support Lead,3/8/2020,40022.7,Master,0,Tabuk - Prince Fahd,EMP-1343,3.4,FALSE,Saudi
+EMP-1099,Faisal,Johnson,emp1099@jarir.com.sa,597657112,1/12/2019,Female,IT Support,System Administrator,1/10/2019,8899.12,Master,24,Mecca - Al Aziziyah,EMP-1138,3.1,TRUE,Saudi
+EMP-1100,John,Al-Bishi,emp1100@jarir.com.sa,516047397,1/7/1985,Female,Marketing,Digital Marketing Manager,4/22/2020,42186.2,PhD,15,Dammam - Al Faisaliyah,EMP-1016,3.3,TRUE,Filipino
+EMP-1101,Reem,Al-Saud,emp1101@jarir.com.sa,545586313,11/10/1975,Male,Logistics,Transport Manager,10/30/2021,38061.46,High School,23,Tabuk - Prince Fahd,EMP-1204,2.8,FALSE,Saudi
+EMP-1102,Maha,Al-Qahtani,emp1102@jarir.com.sa,585749259,5/16/2005,Female,IT Support,IT Manager,5/24/2018,33491.17,Diploma,21,Dammam - Al Faisaliyah,EMP-1256,2.9,FALSE,Indian
+EMP-1103,Huda,Al-Shehri,emp1103@jarir.com.sa,585022199,9/23/2003,Male,Finance,Payroll Specialist,5/1/2018,12280.41,Master,12,Jeddah - Red Sea Mall,EMP-1191,4.2,FALSE,Indian
+EMP-1104,Faisal,Johnson,emp1104@jarir.com.sa,574024097,3/27/1980,Female,Sales,Sales Representative,11/2/2024,35551.85,High School,21,Riyadh - Olaya,EMP-1470,3.9,TRUE,Indian
+EMP-1105,Daniel,Al-Malki,emp1105@jarir.com.sa,567466328,10/19/1999,Male,Logistics,Logistics Coordinator,4/2/2025,34664.26,PhD,12,Tabuk - Prince Fahd,EMP-1420,3.7,TRUE,Filipino
+EMP-1106,Sultan,Al-Saud,emp1106@jarir.com.sa,587934048,7/17/1985,Male,Management,Operations Director,12/20/2017,7152.4,Bachelor,24,Riyadh - Olaya,EMP-1014,2.8,FALSE,Saudi
+EMP-1107,Khalid,Al-Shehri,emp1107@jarir.com.sa,568150716,6/19/2014,Female,Quality Assurance,Compliance Officer,7/15/2022,26896.78,High School,1,Khobar - Corniche,EMP-1116,4.2,TRUE,Indian
+EMP-1108,Ahmed,Al-Malki,emp1108@jarir.com.sa,598417065,6/2/1984,Female,Logistics,Transport Manager,4/12/2019,4465.68,Master,21,Mecca - Al Aziziyah,EMP-1011,3.8,FALSE,Saudi
+EMP-1109,David,Garcia,emp1109@jarir.com.sa,528423538,4/29/1980,Female,Marketing,Marketing Coordinator,3/26/2020,13088.14,Bachelor,22,Taif - Al Hawiyah,EMP-1130,2.7,TRUE,Saudi
+EMP-1110,Reem,Khan,emp1110@jarir.com.sa,598113527,3/27/1991,Female,Inventory,Warehouse Supervisor,8/15/2020,19482.25,High School,6,Khobar - Corniche,EMP-1171,3.1,FALSE,Jordanian
+EMP-1111,John,Miller,emp1111@jarir.com.sa,547750036,12/19/1975,Female,Sales,Sales Manager,9/25/2021,28654.06,High School,13,Khobar - Corniche,EMP-1025,2.7,FALSE,Egyptian
+EMP-1112,Maha,Al-Malki,emp1112@jarir.com.sa,542473142,3/14/2001,Female,Inventory,Stock Controller,11/6/2017,4061.86,Bachelor,17,Riyadh - Granada,EMP-1209,4.2,FALSE,Egyptian
+EMP-1113,John,Al-Shehri,emp1113@jarir.com.sa,591750052,11/24/2014,Male,Customer Service,Customer Service Rep,3/16/2016,41138.26,Master,2,Mecca - Al Aziziyah,EMP-1145,2.8,TRUE,Saudi
+EMP-1114,Abdullah,Al-Bishi,emp1114@jarir.com.sa,534752069,11/10/2006,Male,IT Support,IT Technician,5/15/2024,32347.21,Bachelor,3,Jeddah - Tahlia,EMP-1282,3,TRUE,Filipino
+EMP-1115,Faisal,Al-Harbi,emp1115@jarir.com.sa,578685104,6/21/2006,Male,IT Support,System Administrator,1/19/2025,29954.63,Master,15,Jeddah - Red Sea Mall,EMP-1288,4.1,TRUE,Saudi
+EMP-1116,John,Al-Dosari,emp1116@jarir.com.sa,551260289,7/13/2009,Female,Finance,Financial Analyst,3/18/2020,24693.67,PhD,18,Jeddah - Tahlia,EMP-1359,2.7,FALSE,Indian
+EMP-1117,Daniel,Al-Farsi,emp1117@jarir.com.sa,564032016,10/17/2010,Female,Finance,Accountant,3/20/2024,13207.62,Bachelor,3,Riyadh - Olaya,EMP-1012,4.1,FALSE,Filipino
+EMP-1118,John,Al-Shehri,emp1118@jarir.com.sa,572971473,6/20/1971,Female,Quality Assurance,QA Inspector,3/29/2015,6070.62,Master,15,Taif - Al Hawiyah,EMP-1284,4.2,FALSE,Saudi
+EMP-1119,Hassan,Williams,emp1119@jarir.com.sa,527755998,12/20/2007,Female,Management,Regional Manager,9/24/2023,5302.06,PhD,4,Dammam - Al Faisaliyah,EMP-1185,2.9,TRUE,Filipino
+EMP-1120,William,Al-Qahtani,emp1120@jarir.com.sa,580876027,12/26/2012,Female,Marketing,Brand Manager,11/22/2022,21446.34,High School,19,Riyadh - Olaya,EMP-1051,3.2,TRUE,Saudi
+EMP-1121,Sultan,Johnson,emp1121@jarir.com.sa,541515933,4/30/1979,Female,Quality Assurance,Quality Analyst,3/25/2025,17367.98,Master,0,Jeddah - Tahlia,EMP-1305,4.2,TRUE,Egyptian
+EMP-1122,Khalid,Johnson,emp1122@jarir.com.sa,542221490,4/20/1996,Female,Human Resources,HR Specialist,3/18/2017,6081.27,High School,10,Riyadh - Granada,EMP-1052,3.5,FALSE,Saudi
+EMP-1123,Robert,Al-Qahtani,emp1123@jarir.com.sa,510996783,1/12/2006,Female,Quality Assurance,Quality Analyst,4/29/2022,37093.62,High School,2,Medina - Quba,EMP-1277,5,FALSE,Egyptian
+EMP-1124,Thomas,Al-Bishi,emp1124@jarir.com.sa,576161432,2/8/2009,Male,Logistics,Transport Manager,3/21/2019,4921.33,High School,16,Jeddah - Tahlia,EMP-1246,3.8,TRUE,Filipino
+EMP-1125,Ahmed,Al-Zahrani,emp1125@jarir.com.sa,595405709,3/23/1994,Female,Marketing,Digital Marketing Manager,1/10/2022,32612.7,Diploma,16,Tabuk - Prince Fahd,EMP-1481,4.5,TRUE,Filipino
+EMP-1126,Faisal,Al-Mutairi,emp1126@jarir.com.sa,541609974,4/22/1976,Male,Human Resources,Recruiter,1/31/2023,24671.52,Master,7,Jeddah - Tahlia,EMP-1135,4.3,TRUE,Indian
+EMP-1127,John,Al-Farsi,emp1127@jarir.com.sa,572812411,1/3/1996,Female,Finance,Finance Manager,6/4/2017,39970.58,Master,5,Medina - Quba,EMP-1195,2.6,TRUE,Jordanian
+EMP-1128,Reem,Davis,emp1128@jarir.com.sa,543946715,2/27/1979,Male,Human Resources,HR Manager,4/23/2021,16969.94,High School,3,Dammam - Al Faisaliyah,EMP-1480,4.7,FALSE,Indian
+EMP-1129,Khalid,Johnson,emp1129@jarir.com.sa,572688393,6/16/1996,Male,Sales,Sales Manager,5/1/2015,40210.7,Bachelor,14,Buraidah - Al Nakheel,EMP-1135,3.1,TRUE,Pakistani
+EMP-1130,Richard,Al-Saud,emp1130@jarir.com.sa,573699263,9/9/2008,Male,Sales,Senior Sales Associate,7/4/2018,12237.17,Master,4,Khobar - Corniche,EMP-1400,4.5,FALSE,Egyptian
+EMP-1131,James,Al-Farsi,emp1131@jarir.com.sa,543359263,11/1/2017,Male,IT Support,IT Manager,12/24/2021,16722.84,Diploma,25,Riyadh - Olaya,EMP-1069,3,TRUE,Pakistani
+EMP-1132,Omar,Jones,emp1132@jarir.com.sa,515311181,11/10/2018,Female,Logistics,Logistics Coordinator,10/30/2021,13120.38,Bachelor,12,Jeddah - Red Sea Mall,EMP-1367,3.1,FALSE,Filipino
+EMP-1133,Lama,Al-Saud,emp1133@jarir.com.sa,539534730,12/20/1975,Female,IT Support,IT Technician,10/17/2017,21913.6,Bachelor,4,Khobar - Corniche,EMP-1074,3.4,TRUE,Egyptian
+EMP-1134,David,Rodriguez,emp1134@jarir.com.sa,534198744,1/2/2014,Male,Quality Assurance,Compliance Officer,5/12/2015,13944.76,Master,1,Buraidah - Al Nakheel,EMP-1306,3.7,FALSE,Filipino
+EMP-1135,Ahmed,Williams,emp1135@jarir.com.sa,549932394,5/12/1973,Male,Inventory,Inventory Clerk,3/24/2025,35594.96,PhD,4,Khobar - Corniche,EMP-1219,3.2,FALSE,Saudi
+EMP-1136,Maha,Jones,emp1136@jarir.com.sa,587481288,11/20/2004,Male,Finance,Financial Analyst,11/11/2020,39196.17,High School,12,Taif - Al Hawiyah,EMP-1185,2.6,TRUE,Filipino
+EMP-1137,Reem,Smith,emp1137@jarir.com.sa,589937449,8/11/1986,Female,Sales,Sales Manager,7/2/2020,5857.87,Master,18,Abha - Al Saada,EMP-1051,4.6,TRUE,Jordanian
+EMP-1138,Sarah,Garcia,emp1138@jarir.com.sa,519291577,2/15/1989,Male,Quality Assurance,QA Inspector,9/4/2015,39104.85,Diploma,3,Riyadh - Olaya,EMP-1135,3.1,TRUE,Saudi
+EMP-1139,Aisha,Al-Qahtani,emp1139@jarir.com.sa,562327520,7/24/1989,Male,Quality Assurance,QA Inspector,11/20/2020,28783.58,Diploma,14,Dammam - Al Faisaliyah,EMP-1203,2.5,FALSE,Egyptian
+EMP-1140,Richard,Al-Dosari,emp1140@jarir.com.sa,539134825,2/10/2003,Female,Finance,Finance Manager,4/20/2018,21160.86,Bachelor,25,Tabuk - Prince Fahd,EMP-1197,3,FALSE,Saudi
+EMP-1141,Fatima,Al-Qahtani,emp1141@jarir.com.sa,551147360,2/21/2011,Male,Management,General Manager,6/5/2021,24421.1,PhD,20,Khobar - Corniche,EMP-1407,2.8,TRUE,Egyptian
+EMP-1142,Daniel,Al-Saud,emp1142@jarir.com.sa,580598425,10/22/1993,Female,IT Support,Network Engineer,10/31/2018,35167.69,High School,13,Khobar - Corniche,EMP-1084,3.5,TRUE,Pakistani
+EMP-1143,Omar,Al-Zahrani,emp1143@jarir.com.sa,538603124,3/3/1989,Female,Marketing,Digital Marketing Manager,9/28/2020,15077.09,Diploma,1,Abha - Al Saada,EMP-1039,3.8,TRUE,Saudi
+EMP-1144,Richard,Al-Ahmadi,emp1144@jarir.com.sa,512711803,11/6/1993,Female,Customer Service,Customer Support Lead,5/7/2022,25762.74,Bachelor,17,Medina - Quba,EMP-1314,2.8,FALSE,Saudi
+EMP-1145,Sultan,Al-Saud,emp1145@jarir.com.sa,597829907,9/20/1980,Female,Customer Service,Customer Service Rep,6/5/2016,21580.33,Diploma,15,Dammam - Al Faisaliyah,EMP-1337,2.7,FALSE,Saudi
+EMP-1146,Reem,Al-Ahmadi,emp1146@jarir.com.sa,566655624,2/3/2003,Male,Finance,Financial Analyst,11/29/2019,30584.64,Bachelor,10,Riyadh - Olaya,EMP-1278,3.3,TRUE,Saudi
+EMP-1147,Maha,Khan,emp1147@jarir.com.sa,525826122,1/3/1992,Female,IT Support,System Administrator,8/24/2019,14895.99,PhD,10,Buraidah - Al Nakheel,EMP-1148,4.2,FALSE,Saudi
+EMP-1148,Khalid,Al-Farsi,emp1148@jarir.com.sa,593753141,5/27/1992,Male,Quality Assurance,Quality Analyst,11/26/2023,27605.36,Bachelor,17,Dammam - Al Faisaliyah,EMP-1130,4.8,TRUE,Saudi
+EMP-1149,Abdullah,Al-Dosari,emp1149@jarir.com.sa,512177600,7/27/1994,Male,Sales,Sales Manager,12/25/2019,19731.28,Bachelor,3,Tabuk - Prince Fahd,EMP-1359,4.5,TRUE,Egyptian
+EMP-1150,Ali,Davis,emp1150@jarir.com.sa,566082407,1/4/2005,Female,IT Support,Network Engineer,8/8/2022,13020.17,Bachelor,1,Dammam - Al Faisaliyah,EMP-1428,4.9,TRUE,Saudi
+EMP-1151,Nora,Al-Ghamdi,emp1151@jarir.com.sa,565634858,2/17/1979,Female,Customer Service,Customer Support Lead,7/5/2020,30179.83,Bachelor,25,Khobar - Corniche,EMP-1437,3,TRUE,Indian
+EMP-1152,Hassan,Williams,emp1152@jarir.com.sa,576914772,1/17/2001,Female,Logistics,Logistics Coordinator,9/14/2022,10433.78,Diploma,5,Khobar - Corniche,EMP-1104,3.8,TRUE,Pakistani
+EMP-1153,Sarah,Al-Ghamdi,emp1153@jarir.com.sa,569512847,11/5/2017,Female,Logistics,Logistics Coordinator,8/26/2020,20663.81,High School,6,Riyadh - Granada,EMP-1085,4.2,TRUE,Saudi
+EMP-1154,Michael,Davis,emp1154@jarir.com.sa,573012722,6/17/1976,Female,Inventory,Inventory Manager,11/1/2023,6255.78,High School,10,Mecca - Al Aziziyah,EMP-1172,4.7,TRUE,Filipino
+EMP-1155,Ahmed,Khan,emp1155@jarir.com.sa,579287716,1/4/1995,Male,Marketing,Marketing Specialist,12/14/2016,14544.62,Master,21,Buraidah - Al Nakheel,EMP-1135,5,TRUE,Egyptian
+EMP-1156,Sarah,Rodriguez,emp1156@jarir.com.sa,530239957,9/6/2015,Female,Human Resources,Recruiter,2/12/2025,6482.22,PhD,9,Khobar - Corniche,EMP-1084,4.2,TRUE,Indian
+EMP-1157,Richard,Al-Farsi,emp1157@jarir.com.sa,555103307,3/11/1998,Male,Sales,Sales Manager,7/28/2022,28330.1,High School,10,Buraidah - Al Nakheel,EMP-1197,4.8,FALSE,Saudi
+EMP-1158,Sarah,Al-Otaibi,emp1158@jarir.com.sa,561742515,12/23/1980,Female,Finance,Accountant,8/8/2024,4772.37,Diploma,14,Khobar - Corniche,EMP-1319,4.7,TRUE,Filipino
+EMP-1159,Yasser,Al-Harbi,emp1159@jarir.com.sa,588774320,5/8/1977,Male,Human Resources,Training Coordinator,10/29/2023,7316.68,Master,12,Tabuk - Prince Fahd,EMP-1135,2.9,TRUE,Jordanian
+EMP-1160,Lama,Al-Harbi,emp1160@jarir.com.sa,546960736,10/10/1989,Male,Quality Assurance,Quality Analyst,11/30/2019,25538.53,Master,13,Riyadh - Granada,EMP-1184,4.4,FALSE,Saudi
+EMP-1161,William,Al-Rashid,emp1161@jarir.com.sa,561247452,1/7/1993,Female,IT Support,IT Manager,9/6/2016,15004.49,Master,23,Jeddah - Red Sea Mall,EMP-1452,3.1,FALSE,Filipino
+EMP-1162,John,Smith,emp1162@jarir.com.sa,514904348,12/30/1980,Female,Marketing,Digital Marketing Manager,2/24/2020,23433.26,Bachelor,13,Jeddah - Red Sea Mall,EMP-1230,4.5,TRUE,Saudi
+EMP-1163,Nora,Al-Rashid,emp1163@jarir.com.sa,548313859,8/6/1988,Female,Quality Assurance,QA Inspector,9/12/2021,30455.8,Bachelor,1,Dammam - Al Faisaliyah,EMP-1114,3.6,TRUE,Saudi
+EMP-1164,Hassan,Al-Harbi,emp1164@jarir.com.sa,555898879,9/5/2006,Female,IT Support,IT Manager,2/3/2025,22925.49,High School,8,Mecca - Al Aziziyah,EMP-1188,2.6,TRUE,Pakistani
+EMP-1165,Hassan,Al-Zahrani,emp1165@jarir.com.sa,513771751,2/19/1982,Male,Sales,Key Account Manager,3/24/2018,9707.68,PhD,11,Jeddah - Tahlia,EMP-1110,2.6,TRUE,Pakistani
+EMP-1166,Michael,Al-Dosari,emp1166@jarir.com.sa,526941688,4/16/1994,Male,Management,General Manager,10/18/2015,28235.92,PhD,15,Riyadh - Olaya,EMP-1135,3.8,TRUE,Indian
+EMP-1167,Dana,Al-Saud,emp1167@jarir.com.sa,585443149,6/19/2017,Female,IT Support,System Administrator,10/14/2024,41615.12,High School,17,Medina - Quba,EMP-1369,3.3,TRUE,Saudi
+EMP-1168,Khalid,Al-Otaibi,emp1168@jarir.com.sa,577300696,11/5/2002,Male,Management,General Manager,4/8/2018,13036.39,High School,20,Medina - Quba,EMP-1444,2.9,TRUE,Saudi
+EMP-1169,Dana,Miller,emp1169@jarir.com.sa,582018001,3/23/2005,Male,Sales,Sales Representative,10/19/2016,7724.5,Master,25,Taif - Al Hawiyah,EMP-1359,4.6,TRUE,Saudi
+EMP-1170,Yasser,Al-Mutairi,emp1170@jarir.com.sa,524717669,10/1/2018,Male,Human Resources,HR Manager,4/22/2022,24450.02,Bachelor,18,Medina - Quba,EMP-1372,3.6,TRUE,Egyptian
+EMP-1171,Hassan,Garcia,emp1171@jarir.com.sa,516545588,3/16/2014,Male,Quality Assurance,Compliance Officer,1/3/2021,27288.44,High School,11,Khobar - Corniche,EMP-1107,5,FALSE,Saudi
+EMP-1172,Hassan,Miller,emp1172@jarir.com.sa,552674587,5/3/2014,Female,Logistics,Transport Manager,11/13/2016,21943.78,High School,17,Buraidah - Al Nakheel,EMP-1185,4.2,TRUE,Saudi
+EMP-1173,Fatima,Khan,emp1173@jarir.com.sa,527648922,11/2/1995,Female,Human Resources,HR Manager,6/30/2017,41558.15,High School,1,Riyadh - Granada,EMP-1136,3.1,TRUE,Pakistani
+EMP-1174,Ali,Davis,emp1174@jarir.com.sa,557138206,2/10/2004,Female,Human Resources,HR Specialist,6/18/2018,41308.49,High School,15,Riyadh - Granada,EMP-1495,4.3,FALSE,Egyptian
+EMP-1175,Nora,Jones,emp1175@jarir.com.sa,545702796,11/25/1993,Male,IT Support,IT Technician,11/5/2023,24112.53,Bachelor,1,Khobar - Corniche,EMP-1372,3.2,TRUE,Filipino
+EMP-1176,Sarah,Al-Malki,emp1176@jarir.com.sa,591973947,1/11/1992,Female,Quality Assurance,Quality Analyst,1/14/2020,9440.05,Bachelor,15,Mecca - Al Aziziyah,EMP-1487,3.2,TRUE,Filipino
+EMP-1177,Dana,Al-Hassan,emp1177@jarir.com.sa,536310595,4/6/2001,Female,IT Support,Network Engineer,5/23/2022,4242.61,PhD,14,Taif - Al Hawiyah,EMP-1135,3,TRUE,Egyptian
+EMP-1178,Thomas,Rodriguez,emp1178@jarir.com.sa,571993522,3/24/1992,Female,Customer Service,Customer Service Rep,8/16/2020,5647.96,Bachelor,25,Abha - Al Saada,EMP-1303,3.3,FALSE,Egyptian
+EMP-1179,James,Al-Harbi,emp1179@jarir.com.sa,527532193,11/12/1980,Female,Management,General Manager,12/5/2019,19391.55,PhD,3,Riyadh - Olaya,EMP-1292,3.4,FALSE,Jordanian
+EMP-1180,Omar,Johnson,emp1180@jarir.com.sa,568761945,8/22/1994,Female,Finance,Accountant,5/2/2022,10968.36,Bachelor,3,Riyadh - Olaya,EMP-1194,3.4,TRUE,Saudi
+EMP-1181,Nora,Davis,emp1181@jarir.com.sa,529064566,1/1/1994,Male,IT Support,Network Engineer,2/12/2022,13411.03,High School,2,Dammam - Al Faisaliyah,EMP-1179,4.2,TRUE,Jordanian
+EMP-1182,Ahmed,Al-Harbi,emp1182@jarir.com.sa,565954338,12/9/2016,Male,Human Resources,Training Coordinator,2/22/2016,19462.09,Diploma,16,Abha - Al Saada,EMP-1159,3.5,TRUE,Saudi
+EMP-1183,Sarah,Brown,emp1183@jarir.com.sa,517155103,1/23/1987,Male,Logistics,Transport Manager,6/20/2019,32862.46,Master,19,Mecca - Al Aziziyah,EMP-1299,3.9,TRUE,Pakistani
+EMP-1184,Lama,Garcia,emp1184@jarir.com.sa,553115076,1/20/1975,Male,Inventory,Warehouse Supervisor,2/16/2022,8947.82,Diploma,9,Tabuk - Prince Fahd,EMP-1375,3.3,TRUE,Saudi
+EMP-1185,Michael,Al-Otaibi,emp1185@jarir.com.sa,543367777,6/2/2015,Male,Customer Service,Customer Support Lead,10/20/2020,40124.01,Diploma,7,Abha - Al Saada,EMP-1151,4.2,FALSE,Indian
+EMP-1186,Daniel,Williams,emp1186@jarir.com.sa,543348564,11/30/2011,Male,Logistics,Delivery Supervisor,7/27/2016,9371.33,PhD,8,Tabuk - Prince Fahd,EMP-1097,4,TRUE,Saudi
+EMP-1187,Huda,Al-Zahrani,emp1187@jarir.com.sa,577086334,8/22/1977,Male,Sales,Senior Sales Associate,2/25/2025,12171.66,Master,0,Riyadh - Olaya,EMP-1181,2.9,TRUE,Saudi
+EMP-1188,Mohammed,Brown,emp1188@jarir.com.sa,579452514,2/8/1984,Male,Inventory,Warehouse Supervisor,7/20/2018,30485.94,Diploma,15,Buraidah - Al Nakheel,EMP-1135,4.3,TRUE,Jordanian
+EMP-1189,Aisha,Miller,emp1189@jarir.com.sa,566817265,4/20/2018,Female,Quality Assurance,Compliance Officer,2/1/2024,24242.72,Diploma,16,Jeddah - Red Sea Mall,EMP-1047,4.3,TRUE,Jordanian
+EMP-1190,Hassan,Al-Ahmadi,emp1190@jarir.com.sa,522973247,7/24/1983,Female,Logistics,Delivery Supervisor,5/4/2017,35990.9,PhD,6,Riyadh - Olaya,EMP-1308,3.8,TRUE,Saudi
+EMP-1191,Nora,Al-Zahrani,emp1191@jarir.com.sa,570035781,1/23/1995,Female,IT Support,IT Technician,6/23/2016,41050.89,Bachelor,12,Abha - Al Saada,EMP-1120,3,FALSE,Filipino
+EMP-1192,Hassan,Miller,emp1192@jarir.com.sa,566350336,6/23/1982,Female,Marketing,Brand Manager,3/30/2025,26983.15,PhD,8,Riyadh - Granada,EMP-1263,2.6,TRUE,Jordanian
+EMP-1193,Dana,Al-Saud,emp1193@jarir.com.sa,599335680,6/23/2018,Female,Quality Assurance,Compliance Officer,3/9/2016,38071.11,PhD,20,Jeddah - Red Sea Mall,EMP-1016,3.3,FALSE,Saudi
+EMP-1194,Sarah,Miller,emp1194@jarir.com.sa,585009390,12/6/2011,Male,Finance,Accountant,4/15/2025,28335.17,Master,11,Tabuk - Prince Fahd,EMP-1154,3.4,TRUE,Jordanian
+EMP-1195,Mohammed,Al-Farsi,emp1195@jarir.com.sa,577315629,2/23/1989,Male,Inventory,Warehouse Supervisor,9/20/2020,9821.89,Bachelor,25,Abha - Al Saada,EMP-1024,3.9,TRUE,Saudi
+EMP-1196,Charles,Garcia,emp1196@jarir.com.sa,537689543,5/4/2005,Female,Inventory,Inventory Manager,10/4/2019,6438.33,PhD,4,Tabuk - Prince Fahd,EMP-1451,2.8,TRUE,Saudi
+EMP-1197,Abdullah,Jones,emp1197@jarir.com.sa,574186529,8/28/2012,Female,Sales,Key Account Manager,6/21/2024,7076.27,Master,13,Taif - Al Hawiyah,EMP-1478,4.6,FALSE,Pakistani
+EMP-1198,David,Khan,emp1198@jarir.com.sa,552647424,2/26/1995,Male,Quality Assurance,Compliance Officer,11/2/2017,23632.07,Master,11,Mecca - Al Aziziyah,EMP-1080,4.1,TRUE,Jordanian
+EMP-1199,Maha,Rodriguez,emp1199@jarir.com.sa,580139925,4/28/2000,Female,Human Resources,HR Specialist,1/25/2023,29172.18,High School,15,Tabuk - Prince Fahd,EMP-1347,3.3,TRUE,Filipino
+EMP-1200,Rana,Garcia,emp1200@jarir.com.sa,555561424,9/14/2016,Female,Quality Assurance,Compliance Officer,3/8/2022,40110.53,Diploma,16,Taif - Al Hawiyah,EMP-1132,3.4,TRUE,Saudi
+EMP-1201,Charles,Al-Malki,emp1201@jarir.com.sa,567284198,2/7/2018,Female,Quality Assurance,Compliance Officer,3/21/2025,18363.31,High School,10,Tabuk - Prince Fahd,EMP-1121,3.2,TRUE,Indian
+EMP-1202,Sarah,Al-Mutairi,emp1202@jarir.com.sa,517046697,12/24/1991,Female,Marketing,Digital Marketing Manager,7/5/2019,7539.7,Bachelor,20,Riyadh - Olaya,EMP-1249,3.2,TRUE,Pakistani
+EMP-1203,Michael,Brown,emp1203@jarir.com.sa,555063627,10/30/1999,Male,Quality Assurance,Quality Analyst,3/3/2022,4046.6,Diploma,8,Buraidah - Al Nakheel,EMP-1428,2.5,TRUE,Jordanian
+EMP-1204,Nora,Al-Dosari,emp1204@jarir.com.sa,538328461,11/21/1986,Male,Sales,Key Account Manager,10/16/2024,36724.5,Master,25,Jeddah - Red Sea Mall,EMP-1284,3,FALSE,Indian
+EMP-1205,Ahmed,Al-Qahtani,emp1205@jarir.com.sa,537455836,2/3/2010,Female,Inventory,Inventory Manager,1/23/2020,9646.78,High School,14,Mecca - Al Aziziyah,EMP-1196,2.7,TRUE,Saudi
+EMP-1206,Khalid,Al-Saud,emp1206@jarir.com.sa,540467360,2/29/2000,Female,Sales,Sales Manager,1/20/2018,37880.83,Master,20,Dammam - Al Faisaliyah,EMP-1427,2.7,TRUE,Indian
+EMP-1207,James,Al-Bishi,emp1207@jarir.com.sa,553132349,9/19/1988,Female,Customer Service,Customer Service Rep,6/20/2022,15899.43,Master,17,Dammam - Al Faisaliyah,EMP-1135,4.7,FALSE,Saudi
+EMP-1208,David,Jones,emp1208@jarir.com.sa,570085385,1/30/2000,Male,Inventory,Warehouse Supervisor,5/8/2025,11380.13,PhD,13,Taif - Al Hawiyah,EMP-1328,3.3,TRUE,Saudi
+EMP-1209,Mohammed,Rodriguez,emp1209@jarir.com.sa,515756113,7/6/1987,Female,Inventory,Inventory Manager,4/29/2023,21931.23,Diploma,17,Khobar - Corniche,EMP-1262,4.4,TRUE,Indian
+EMP-1210,Nora,Johnson,emp1210@jarir.com.sa,598003179,12/17/2012,Female,Human Resources,Training Coordinator,6/1/2016,18249.19,High School,21,Medina - Quba,EMP-1207,3.7,TRUE,Saudi
+EMP-1211,Khalid,Brown,emp1211@jarir.com.sa,577240344,3/18/2012,Female,Inventory,Warehouse Supervisor,7/1/2015,28590.97,PhD,23,Buraidah - Al Nakheel,EMP-1005,2.8,TRUE,Saudi
+EMP-1212,Michael,Al-Otaibi,emp1212@jarir.com.sa,560311591,4/14/1973,Male,Inventory,Warehouse Supervisor,5/5/2016,30411.69,Bachelor,2,Tabuk - Prince Fahd,EMP-1453,3.3,TRUE,Filipino
+EMP-1213,James,Al-Dosari,emp1213@jarir.com.sa,589761737,8/13/1972,Male,Quality Assurance,QA Inspector,8/26/2020,37964.25,Master,22,Riyadh - Olaya,EMP-1393,3.6,TRUE,Saudi
+EMP-1214,Faisal,Smith,emp1214@jarir.com.sa,528976254,8/25/1988,Female,Inventory,Stock Controller,1/20/2025,5987.35,High School,19,Riyadh - Olaya,EMP-1220,4.3,TRUE,Saudi
+EMP-1215,Sultan,Williams,emp1215@jarir.com.sa,525438599,1/17/1976,Male,Quality Assurance,Compliance Officer,5/31/2018,35876.47,Master,0,Riyadh - Olaya,EMP-1068,4.5,FALSE,Egyptian
+EMP-1216,David,Al-Ahmadi,emp1216@jarir.com.sa,590122935,10/22/1996,Male,Management,Operations Director,9/5/2022,5314.15,Diploma,17,Jeddah - Red Sea Mall,EMP-1135,4.5,TRUE,Saudi
+EMP-1217,Maha,Al-Hassan,emp1217@jarir.com.sa,575331363,10/30/2006,Male,Quality Assurance,QA Inspector,6/27/2024,18815.94,High School,0,Riyadh - Olaya,EMP-1036,4.3,TRUE,Jordanian
+EMP-1218,Nora,Johnson,emp1218@jarir.com.sa,584096669,2/24/1972,Female,IT Support,IT Manager,3/3/2025,15083.58,PhD,25,Dammam - Al Faisaliyah,EMP-1322,3.4,TRUE,Saudi
+EMP-1219,William,Al-Farsi,emp1219@jarir.com.sa,599304138,1/24/1974,Female,Customer Service,Customer Support Lead,10/29/2015,9551.24,Master,15,Riyadh - Olaya,EMP-1135,2.6,FALSE,Saudi
+EMP-1220,Lama,Al-Farsi,emp1220@jarir.com.sa,568767814,4/30/2011,Male,Quality Assurance,Quality Analyst,10/2/2020,21761.93,Master,9,Tabuk - Prince Fahd,EMP-1416,3.8,TRUE,Egyptian
+EMP-1221,Dana,Rodriguez,emp1221@jarir.com.sa,580687738,8/5/1984,Female,Quality Assurance,Quality Analyst,7/29/2015,19516.65,Diploma,5,Abha - Al Saada,EMP-1380,4,TRUE,Egyptian
+EMP-1222,Sultan,Smith,emp1222@jarir.com.sa,543931602,9/27/1974,Male,Marketing,Digital Marketing Manager,1/12/2018,20078.19,PhD,18,Abha - Al Saada,EMP-1384,3.6,FALSE,Saudi
+EMP-1223,Hassan,Al-Farsi,emp1223@jarir.com.sa,583251508,5/17/2012,Male,Finance,Accountant,1/28/2015,7960.33,Bachelor,15,Riyadh - Olaya,EMP-1373,4.2,TRUE,Egyptian
+EMP-1224,Khalid,Al-Farsi,emp1224@jarir.com.sa,594724464,10/28/1978,Male,Management,General Manager,6/1/2024,44850.46,Bachelor,22,Jeddah - Red Sea Mall,EMP-1135,3.7,FALSE,Egyptian
+EMP-1225,James,Al-Hassan,emp1225@jarir.com.sa,574533428,8/27/1985,Male,Finance,Finance Manager,9/17/2015,27071.64,High School,9,Mecca - Al Aziziyah,EMP-1186,2.7,TRUE,Egyptian
+EMP-1226,Abdullah,Al-Dosari,emp1226@jarir.com.sa,526179889,3/22/1989,Male,Management,Regional Manager,12/28/2015,14694.09,Diploma,4,Khobar - Corniche,EMP-1210,2.6,FALSE,Pakistani
+EMP-1227,Maha,Al-Malki,emp1227@jarir.com.sa,597806520,12/25/1986,Male,Marketing,Marketing Coordinator,4/24/2016,40733.67,PhD,14,Jeddah - Red Sea Mall,EMP-1180,3.9,FALSE,Egyptian
+EMP-1228,Omar,Rodriguez,emp1228@jarir.com.sa,513980645,12/29/1989,Female,IT Support,System Administrator,10/13/2024,29908.47,Bachelor,24,Riyadh - Olaya,EMP-1393,3.5,FALSE,Jordanian
+EMP-1229,Robert,Brown,emp1229@jarir.com.sa,511895021,7/26/2015,Male,IT Support,IT Manager,10/27/2023,11467.04,Master,8,Medina - Quba,EMP-1227,3.7,FALSE,Pakistani
+EMP-1230,Ali,Garcia,emp1230@jarir.com.sa,539435366,8/12/1978,Male,Marketing,Marketing Specialist,1/18/2024,21942.58,Master,14,Riyadh - Olaya,EMP-1071,3.9,TRUE,Jordanian
+EMP-1231,Charles,Al-Bishi,emp1231@jarir.com.sa,570999357,8/16/1987,Male,Inventory,Inventory Manager,3/13/2017,22496.4,Diploma,9,Abha - Al Saada,EMP-1135,4.9,TRUE,Saudi
+EMP-1232,Faisal,Al-Saud,emp1232@jarir.com.sa,566040477,6/29/1974,Male,Inventory,Inventory Manager,8/6/2021,32450.38,Master,23,Abha - Al Saada,EMP-1135,3.9,TRUE,Egyptian
+EMP-1233,Aisha,Garcia,emp1233@jarir.com.sa,586233017,1/29/2004,Female,Sales,Sales Manager,8/13/2020,43122.31,PhD,15,Taif - Al Hawiyah,EMP-1391,4.7,FALSE,Saudi
+EMP-1234,Rana,Brown,emp1234@jarir.com.sa,539282261,6/14/2008,Male,Inventory,Stock Controller,5/2/2023,12200.28,High School,11,Dammam - Al Faisaliyah,EMP-1461,4.4,TRUE,Saudi
+EMP-1235,Aisha,Garcia,emp1235@jarir.com.sa,514560810,5/8/2013,Female,Logistics,Delivery Supervisor,1/20/2020,17055.78,High School,12,Buraidah - Al Nakheel,EMP-1073,3.7,TRUE,Jordanian
+EMP-1236,Aisha,Al-Otaibi,emp1236@jarir.com.sa,548145254,10/9/1972,Female,Inventory,Warehouse Supervisor,11/30/2023,7355,PhD,5,Jeddah - Tahlia,EMP-1055,4.8,TRUE,Jordanian
+EMP-1237,Robert,Al-Dosari,emp1237@jarir.com.sa,536790139,11/13/1997,Female,Finance,Payroll Specialist,12/2/2022,18722.45,PhD,22,Jeddah - Tahlia,EMP-1473,3,FALSE,Saudi
+EMP-1238,Khalid,Al-Bishi,emp1238@jarir.com.sa,581447879,5/27/2013,Male,Logistics,Logistics Coordinator,6/19/2024,14465.25,PhD,24,Medina - Quba,EMP-1094,2.7,TRUE,Indian
+EMP-1239,Sarah,Al-Rashid,emp1239@jarir.com.sa,587928943,1/4/2012,Female,Inventory,Stock Controller,12/5/2018,31219.74,PhD,3,Abha - Al Saada,EMP-1089,3.5,TRUE,Saudi
+EMP-1240,Maha,Rodriguez,emp1240@jarir.com.sa,575285854,8/16/1977,Female,Human Resources,Recruiter,12/25/2022,36396.18,Master,21,Tabuk - Prince Fahd,EMP-1021,3.9,FALSE,Egyptian
+EMP-1241,Richard,Al-Mutairi,emp1241@jarir.com.sa,598585237,10/4/1977,Female,Sales,Senior Sales Associate,5/17/2015,12739.52,PhD,20,Buraidah - Al Nakheel,EMP-1371,4.9,TRUE,Indian
+EMP-1242,Rana,Al-Mutairi,emp1242@jarir.com.sa,583279700,10/24/1974,Female,IT Support,IT Technician,3/16/2015,5551.4,Diploma,11,Riyadh - Granada,EMP-1420,4.9,FALSE,Saudi
+EMP-1243,James,Davis,emp1243@jarir.com.sa,558828781,2/17/2011,Female,Management,General Manager,9/14/2023,10336.56,PhD,15,Dammam - Al Faisaliyah,EMP-1019,3.8,TRUE,Saudi
+EMP-1244,Michael,Khan,emp1244@jarir.com.sa,551780711,4/12/1979,Male,Quality Assurance,Quality Analyst,12/21/2021,36622.21,Bachelor,23,Abha - Al Saada,EMP-1232,4.3,TRUE,Indian
+EMP-1245,Robert,Al-Rashid,emp1245@jarir.com.sa,558472159,7/28/1980,Male,Sales,Sales Representative,6/5/2024,29354.16,Bachelor,19,Jeddah - Tahlia,EMP-1475,4.5,FALSE,Saudi
+EMP-1246,William,Khan,emp1246@jarir.com.sa,550596225,9/15/2004,Male,Marketing,Brand Manager,12/22/2021,39599.7,PhD,20,Dammam - Al Faisaliyah,EMP-1385,3.3,TRUE,Pakistani
+EMP-1247,Charles,Al-Harbi,emp1247@jarir.com.sa,590151686,3/22/1971,Female,Management,General Manager,8/23/2022,35657.08,Master,25,Riyadh - Olaya,EMP-1418,4.8,TRUE,Pakistani
+EMP-1248,David,Al-Mutairi,emp1248@jarir.com.sa,556115805,1/29/2002,Female,Human Resources,HR Specialist,10/17/2018,37012.17,Bachelor,6,Taif - Al Hawiyah,EMP-1135,3.5,FALSE,Saudi
+EMP-1249,Huda,Al-Otaibi,emp1249@jarir.com.sa,591048100,11/23/1984,Female,Quality Assurance,Quality Analyst,8/3/2015,42590.3,High School,7,Khobar - Corniche,EMP-1316,4.8,TRUE,Saudi
+EMP-1250,Dana,Jones,emp1250@jarir.com.sa,560572899,5/20/1998,Male,Marketing,Marketing Coordinator,12/10/2018,26285.71,PhD,14,Taif - Al Hawiyah,EMP-1135,4.9,TRUE,Indian
+EMP-1251,John,Smith,emp1251@jarir.com.sa,543478532,6/1/1995,Male,Marketing,Marketing Specialist,4/28/2024,38136.96,Master,13,Dammam - Al Faisaliyah,EMP-1135,3.7,TRUE,Saudi
+EMP-1252,Mohammed,Al-Ghamdi,emp1252@jarir.com.sa,550248665,12/6/1996,Female,Finance,Payroll Specialist,2/25/2015,32408.21,High School,7,Tabuk - Prince Fahd,EMP-1169,3.6,FALSE,Indian
+EMP-1253,Abdullah,Al-Mutairi,emp1253@jarir.com.sa,575211230,12/7/2012,Male,Quality Assurance,QA Inspector,8/27/2021,43947.61,Bachelor,16,Medina - Quba,EMP-1295,3.8,TRUE,Indian
+EMP-1254,Charles,Smith,emp1254@jarir.com.sa,570186335,9/6/1985,Male,Quality Assurance,QA Inspector,1/27/2016,31020.94,PhD,5,Buraidah - Al Nakheel,EMP-1250,4.2,TRUE,Saudi
+EMP-1255,Sarah,Al-Ghamdi,emp1255@jarir.com.sa,516851321,12/20/1987,Male,Marketing,Marketing Coordinator,2/7/2020,10572.83,High School,5,Riyadh - Granada,EMP-1240,3.1,TRUE,Pakistani
+EMP-1256,Daniel,Al-Ghamdi,emp1256@jarir.com.sa,581116356,4/14/1979,Female,Inventory,Stock Controller,12/17/2020,14736.86,Bachelor,4,Dammam - Al Faisaliyah,EMP-1304,4.9,TRUE,Indian
+EMP-1257,Maha,Al-Rashid,emp1257@jarir.com.sa,541838100,10/7/1972,Female,Marketing,Marketing Specialist,8/26/2024,27939.84,Master,2,Taif - Al Hawiyah,EMP-1251,3.6,TRUE,Egyptian
+EMP-1258,William,Al-Otaibi,emp1258@jarir.com.sa,571187232,1/26/1985,Male,Human Resources,Training Coordinator,7/21/2016,18790.45,High School,7,Jeddah - Red Sea Mall,EMP-1008,3.4,TRUE,Jordanian
+EMP-1259,James,Garcia,emp1259@jarir.com.sa,543308769,4/27/1997,Female,Human Resources,Training Coordinator,7/25/2019,19072.18,Bachelor,14,Medina - Quba,EMP-1368,2.7,TRUE,Pakistani
+EMP-1260,Ali,Jones,emp1260@jarir.com.sa,521934544,9/5/1988,Female,Logistics,Logistics Coordinator,1/10/2020,12652.87,Bachelor,0,Taif - Al Hawiyah,EMP-1406,3.7,TRUE,Saudi
+EMP-1261,Richard,Al-Bishi,emp1261@jarir.com.sa,564111285,8/2/2013,Female,Logistics,Delivery Supervisor,12/24/2023,8879.72,PhD,22,Jeddah - Red Sea Mall,EMP-1359,4.5,FALSE,Indian
+EMP-1262,Thomas,Jones,emp1262@jarir.com.sa,543664606,7/28/2001,Female,Quality Assurance,Quality Analyst,4/22/2015,20480.76,High School,8,Jeddah - Red Sea Mall,EMP-1257,3.4,TRUE,Egyptian
+EMP-1263,Ali,Rodriguez,emp1263@jarir.com.sa,520529730,8/20/2018,Female,Marketing,Marketing Specialist,7/11/2024,24477.3,Diploma,1,Riyadh - Olaya,EMP-1241,3.2,TRUE,Filipino
+EMP-1264,Dana,Al-Harbi,emp1264@jarir.com.sa,587040804,9/26/1991,Male,Management,Operations Director,7/6/2021,35460.1,PhD,14,Dammam - Al Faisaliyah,EMP-1333,3.2,TRUE,Saudi
+EMP-1265,Abdullah,Al-Ghamdi,emp1265@jarir.com.sa,531021584,8/1/2010,Female,Sales,Sales Manager,11/8/2019,34357.13,Master,13,Mecca - Al Aziziyah,EMP-1360,3.4,TRUE,Saudi
+EMP-1266,Sultan,Al-Zahrani,emp1266@jarir.com.sa,575361721,8/26/2016,Male,Logistics,Logistics Coordinator,6/4/2020,39489.53,Diploma,14,Riyadh - Olaya,EMP-1082,3.3,FALSE,Indian
+EMP-1267,William,Al-Zahrani,emp1267@jarir.com.sa,592032153,1/16/2010,Male,Management,Regional Manager,8/21/2015,44969.82,Diploma,6,Riyadh - Olaya,EMP-1223,4.3,TRUE,Filipino
+EMP-1268,Dana,Garcia,emp1268@jarir.com.sa,593720580,7/17/2010,Male,Logistics,Delivery Supervisor,4/22/2024,42387.47,PhD,17,Jeddah - Tahlia,EMP-1087,3.1,TRUE,Pakistani
+EMP-1269,Abdullah,Williams,emp1269@jarir.com.sa,543178598,7/22/1996,Female,Sales,Sales Representative,8/26/2018,8657.46,Diploma,23,Taif - Al Hawiyah,EMP-1272,2.6,TRUE,Saudi
+EMP-1270,Abdullah,Al-Ghamdi,emp1270@jarir.com.sa,522927629,12/29/1989,Male,Sales,Sales Representative,2/4/2015,33452.07,Bachelor,19,Taif - Al Hawiyah,EMP-1050,4,FALSE,Egyptian
+EMP-1271,Michael,Al-Shehri,emp1271@jarir.com.sa,537207403,9/9/1997,Female,Human Resources,HR Specialist,3/16/2020,34959.49,PhD,10,Riyadh - Olaya,EMP-1135,4.6,TRUE,Pakistani
+EMP-1272,Hassan,Al-Shehri,emp1272@jarir.com.sa,510548195,2/23/2013,Male,Quality Assurance,Compliance Officer,8/26/2022,5037.36,PhD,9,Jeddah - Tahlia,EMP-1432,3.3,TRUE,Pakistani
+EMP-1273,Richard,Al-Mutairi,emp1273@jarir.com.sa,584691566,1/15/2016,Male,Quality Assurance,QA Inspector,5/6/2017,10157.53,Diploma,1,Tabuk - Prince Fahd,EMP-1115,3.5,FALSE,Saudi
+EMP-1274,Ali,Al-Ghamdi,emp1274@jarir.com.sa,527298745,5/7/2016,Female,Human Resources,HR Specialist,1/1/2025,23709.97,Diploma,1,Buraidah - Al Nakheel,EMP-1471,2.7,TRUE,Saudi
+EMP-1275,Robert,Smith,emp1275@jarir.com.sa,536237440,8/29/1985,Male,Management,Store Manager,6/3/2016,13746.33,Master,23,Jeddah - Tahlia,EMP-1249,3.6,FALSE,Jordanian
+EMP-1276,Sarah,Miller,emp1276@jarir.com.sa,596601321,5/25/2003,Female,Human Resources,Training Coordinator,5/9/2019,10148.68,PhD,14,Mecca - Al Aziziyah,EMP-1428,3.8,FALSE,Jordanian
+EMP-1277,Omar,Al-Dosari,emp1277@jarir.com.sa,536746280,6/30/1972,Male,Logistics,Transport Manager,1/25/2022,19335.39,Diploma,15,Taif - Al Hawiyah,EMP-1023,3.3,TRUE,Saudi
+EMP-1278,Faisal,Smith,emp1278@jarir.com.sa,551770167,3/12/2010,Male,Finance,Financial Analyst,10/16/2015,19503.05,PhD,18,Medina - Quba,EMP-1205,3.3,TRUE,Jordanian
+EMP-1279,Abdullah,Smith,emp1279@jarir.com.sa,595730295,6/6/1992,Male,IT Support,IT Technician,5/13/2017,39964.28,Master,6,Dammam - Al Faisaliyah,EMP-1316,2.9,FALSE,Pakistani
+EMP-1280,Lama,Al-Farsi,emp1280@jarir.com.sa,587887670,2/14/1977,Female,Finance,Payroll Specialist,3/23/2019,21933.6,PhD,1,Dammam - Al Faisaliyah,EMP-1019,4.6,TRUE,Filipino
+EMP-1281,Michael,Al-Mutairi,emp1281@jarir.com.sa,550486754,10/10/1996,Male,Human Resources,HR Manager,7/13/2021,7319.72,Master,15,Medina - Quba,EMP-1359,2.8,FALSE,Saudi
+EMP-1282,Charles,Jones,emp1282@jarir.com.sa,510540493,4/8/1993,Female,IT Support,IT Technician,10/8/2023,19796.7,Diploma,21,Riyadh - Olaya,EMP-1190,4.6,TRUE,Pakistani
+EMP-1283,David,Williams,emp1283@jarir.com.sa,581734762,5/31/1974,Male,Logistics,Transport Manager,11/29/2017,14799.24,High School,13,Tabuk - Prince Fahd,EMP-1488,4.6,FALSE,Filipino
+EMP-1284,Fatima,Al-Zahrani,emp1284@jarir.com.sa,586136884,1/6/2019,Female,Sales,Sales Representative,9/15/2020,40245.56,Bachelor,20,Medina - Quba,EMP-1269,2.8,TRUE,Saudi
+EMP-1285,Reem,Rodriguez,emp1285@jarir.com.sa,530053582,8/1/2005,Male,Finance,Finance Manager,8/6/2022,5905.49,Master,6,Tabuk - Prince Fahd,EMP-1361,4,FALSE,Saudi
+EMP-1286,Thomas,Miller,emp1286@jarir.com.sa,536421988,6/17/2015,Female,Sales,Sales Representative,6/6/2024,4706.12,Bachelor,17,Khobar - Corniche,EMP-1239,3.6,FALSE,Jordanian
+EMP-1287,Fatima,Al-Farsi,emp1287@jarir.com.sa,523346543,9/7/2010,Male,Finance,Payroll Specialist,11/22/2020,15920.77,Master,22,Riyadh - Olaya,EMP-1084,3,FALSE,Filipino
+EMP-1288,Mohammed,Johnson,emp1288@jarir.com.sa,583621133,9/1/2000,Female,Management,Operations Director,10/4/2017,17104.08,PhD,9,Medina - Quba,EMP-1151,4.5,FALSE,Saudi
+EMP-1289,Rana,Davis,emp1289@jarir.com.sa,559223669,7/7/2002,Male,Finance,Finance Manager,6/16/2023,9157.38,High School,18,Mecca - Al Aziziyah,EMP-1119,3.2,TRUE,Indian
+EMP-1290,Ahmed,Al-Farsi,emp1290@jarir.com.sa,582645654,6/28/1988,Male,Management,General Manager,5/25/2019,40327.22,High School,18,Jeddah - Tahlia,EMP-1372,2.7,TRUE,Filipino
+EMP-1291,Fatima,Al-Shehri,emp1291@jarir.com.sa,553293664,11/16/1993,Female,Quality Assurance,Quality Analyst,9/29/2018,31673.98,Master,5,Abha - Al Saada,EMP-1135,5,FALSE,Saudi
+EMP-1292,Hassan,Al-Bishi,emp1292@jarir.com.sa,535653713,3/15/1992,Female,IT Support,IT Technician,5/9/2022,14150.08,High School,16,Buraidah - Al Nakheel,EMP-1066,2.7,TRUE,Filipino
+EMP-1293,Robert,Al-Saud,emp1293@jarir.com.sa,558354981,4/30/2005,Female,Marketing,Brand Manager,3/7/2015,40772.24,Master,10,Abha - Al Saada,EMP-1135,3.7,TRUE,Indian
+EMP-1294,Ahmed,Al-Ahmadi,emp1294@jarir.com.sa,588957065,10/3/1994,Female,Inventory,Stock Controller,7/27/2015,6247.77,PhD,3,Medina - Quba,EMP-1369,4.5,FALSE,Saudi
+EMP-1295,David,Al-Qahtani,emp1295@jarir.com.sa,513087977,5/28/1988,Male,IT Support,IT Manager,8/4/2015,5096.41,High School,3,Khobar - Corniche,EMP-1058,4.9,FALSE,Egyptian
+EMP-1296,Charles,Brown,emp1296@jarir.com.sa,514165929,1/23/2007,Male,Inventory,Inventory Manager,4/24/2016,14636.36,Master,10,Khobar - Corniche,EMP-1058,3.5,FALSE,Saudi
+EMP-1297,Mohammed,Rodriguez,emp1297@jarir.com.sa,516987904,3/13/1996,Female,Finance,Finance Manager,6/8/2015,27692.82,Master,18,Taif - Al Hawiyah,EMP-1007,3.4,TRUE,Pakistani
+EMP-1298,Omar,Al-Bishi,emp1298@jarir.com.sa,566683869,4/15/1989,Female,Inventory,Inventory Clerk,1/24/2022,40605.59,Bachelor,22,Medina - Quba,EMP-1005,3.8,FALSE,Indian
+EMP-1299,Mohammed,Al-Qahtani,emp1299@jarir.com.sa,571871675,5/26/2003,Male,Customer Service,Service Manager,3/1/2015,24187.07,Diploma,9,Jeddah - Tahlia,EMP-1135,4.1,TRUE,Jordanian
+EMP-1300,Dana,Al-Farsi,emp1300@jarir.com.sa,522181639,2/12/1994,Male,Finance,Accountant,10/4/2023,32482.07,PhD,7,Riyadh - Olaya,EMP-1243,3.4,FALSE,Egyptian
+EMP-1301,Dana,Al-Hassan,emp1301@jarir.com.sa,576480159,7/13/1976,Female,Customer Service,Service Manager,4/23/2021,11647.48,Diploma,8,Dammam - Al Faisaliyah,EMP-1355,2.8,TRUE,Jordanian
+EMP-1302,Hassan,Al-Zahrani,emp1302@jarir.com.sa,531985125,2/26/2000,Female,Inventory,Inventory Clerk,1/2/2021,25877.64,High School,5,Taif - Al Hawiyah,EMP-1308,2.7,TRUE,Jordanian
+EMP-1303,Aisha,Garcia,emp1303@jarir.com.sa,515491444,5/18/2004,Female,Sales,Sales Representative,10/10/2017,21468.9,Master,15,Jeddah - Tahlia,EMP-1382,4.5,TRUE,Indian
+EMP-1304,Ali,Rodriguez,emp1304@jarir.com.sa,540973875,7/4/1998,Female,Marketing,Marketing Coordinator,7/30/2021,28343.27,Master,22,Riyadh - Granada,EMP-1210,3.4,TRUE,Saudi
+EMP-1305,Aisha,Smith,emp1305@jarir.com.sa,559018686,11/25/2008,Female,Finance,Financial Analyst,6/13/2020,16697.74,PhD,23,Jeddah - Red Sea Mall,EMP-1226,4.6,TRUE,Filipino
+EMP-1306,William,Khan,emp1306@jarir.com.sa,514582517,4/10/1984,Female,Finance,Payroll Specialist,2/5/2020,26263.32,Bachelor,22,Khobar - Corniche,EMP-1226,4.2,FALSE,Jordanian
+EMP-1307,Khalid,Al-Rashid,emp1307@jarir.com.sa,571337462,1/28/1999,Male,Customer Service,Service Manager,12/8/2016,27650.71,Diploma,2,Jeddah - Tahlia,EMP-1255,3.7,FALSE,Egyptian
+EMP-1308,James,Brown,emp1308@jarir.com.sa,513645027,8/20/1988,Female,Logistics,Delivery Supervisor,10/4/2015,22553.49,Diploma,21,Jeddah - Red Sea Mall,EMP-1131,2.8,TRUE,Jordanian
+EMP-1309,Robert,Al-Hassan,emp1309@jarir.com.sa,579641593,6/1/1988,Female,Inventory,Warehouse Supervisor,4/29/2021,36959.55,PhD,1,Jeddah - Tahlia,EMP-1393,4.6,FALSE,Filipino
+EMP-1310,Maha,Al-Harbi,emp1310@jarir.com.sa,527021321,12/21/1992,Male,Quality Assurance,Compliance Officer,5/25/2021,24986.03,Master,10,Mecca - Al Aziziyah,EMP-1237,3.5,TRUE,Saudi
+EMP-1311,Faisal,Smith,emp1311@jarir.com.sa,591850854,5/17/2017,Male,Inventory,Warehouse Supervisor,1/16/2021,40695.92,Diploma,13,Khobar - Corniche,EMP-1269,3.7,TRUE,Saudi
+EMP-1312,Thomas,Jones,emp1312@jarir.com.sa,542011818,11/26/2009,Male,Customer Service,Customer Support Lead,9/3/2024,29821.2,PhD,3,Jeddah - Red Sea Mall,EMP-1071,3,FALSE,Egyptian
+EMP-1313,Khalid,Garcia,emp1313@jarir.com.sa,590204691,2/12/1986,Female,Management,Operations Director,2/16/2018,8972.74,PhD,10,Jeddah - Red Sea Mall,EMP-1183,2.7,TRUE,Egyptian
+EMP-1314,Charles,Al-Ahmadi,emp1314@jarir.com.sa,535735018,11/18/1976,Female,IT Support,System Administrator,5/11/2019,19473.23,Diploma,8,Riyadh - Olaya,EMP-1167,3,TRUE,Pakistani
+EMP-1315,David,Al-Saud,emp1315@jarir.com.sa,516804932,11/22/1970,Female,Finance,Finance Manager,7/25/2018,39471.42,Master,8,Dammam - Al Faisaliyah,EMP-1233,3.4,TRUE,Saudi
+EMP-1316,Robert,Rodriguez,emp1316@jarir.com.sa,566715360,1/6/1991,Male,Inventory,Warehouse Supervisor,1/14/2022,21871.52,Bachelor,13,Mecca - Al Aziziyah,EMP-1094,3.1,TRUE,Saudi
+EMP-1317,David,Smith,emp1317@jarir.com.sa,598332264,10/10/1987,Female,Customer Service,Customer Support Lead,11/1/2018,7540.18,Bachelor,23,Jeddah - Tahlia,EMP-1267,2.6,FALSE,Saudi
+EMP-1318,Fatima,Al-Bishi,emp1318@jarir.com.sa,527136906,9/16/1977,Male,Finance,Financial Analyst,5/20/2019,4768.65,Bachelor,15,Abha - Al Saada,EMP-1351,4.7,TRUE,Saudi
+EMP-1319,Robert,Al-Ghamdi,emp1319@jarir.com.sa,550517107,6/28/2010,Female,Logistics,Transport Manager,5/19/2020,28225.96,Master,2,Mecca - Al Aziziyah,EMP-1158,3.2,TRUE,Indian
+EMP-1320,Ali,Garcia,emp1320@jarir.com.sa,559528535,12/13/2016,Female,Quality Assurance,Quality Analyst,8/6/2022,40887.1,PhD,1,Khobar - Corniche,EMP-1149,2.8,TRUE,Indian
+EMP-1321,Fatima,Al-Farsi,emp1321@jarir.com.sa,526754267,7/21/1978,Female,Inventory,Inventory Manager,6/8/2015,17666.59,Bachelor,12,Buraidah - Al Nakheel,EMP-1335,2.8,TRUE,Jordanian
+EMP-1322,Charles,Williams,emp1322@jarir.com.sa,577484613,11/9/1971,Male,Customer Service,Service Manager,7/14/2024,30896.41,High School,8,Jeddah - Red Sea Mall,EMP-1036,2.6,TRUE,Indian
+EMP-1323,Ahmed,Miller,emp1323@jarir.com.sa,532130713,9/12/2012,Male,Management,Regional Manager,11/25/2022,10724.28,Diploma,20,Abha - Al Saada,EMP-1135,3.6,FALSE,Indian
+EMP-1324,David,Al-Shehri,emp1324@jarir.com.sa,527259648,10/22/1994,Female,Human Resources,Recruiter,7/22/2022,27921.97,PhD,13,Taif - Al Hawiyah,EMP-1267,3.8,TRUE,Indian
+EMP-1325,Rana,Rodriguez,emp1325@jarir.com.sa,599271708,1/17/1972,Male,Quality Assurance,Compliance Officer,12/27/2017,14686.72,Master,9,Taif - Al Hawiyah,EMP-1135,3.3,FALSE,Indian
+EMP-1326,Sarah,Jones,emp1326@jarir.com.sa,596717939,10/26/1977,Female,Customer Service,Service Manager,9/29/2019,20767.91,Diploma,14,Mecca - Al Aziziyah,EMP-1266,3.6,FALSE,Saudi
+EMP-1327,William,Al-Saud,emp1327@jarir.com.sa,576400627,4/3/1990,Male,Human Resources,HR Manager,8/2/2019,26389.68,Master,19,Jeddah - Red Sea Mall,EMP-1334,4.2,TRUE,Saudi
+EMP-1328,Sultan,Garcia,emp1328@jarir.com.sa,512941968,2/11/1984,Female,Inventory,Stock Controller,11/30/2020,26010.6,Diploma,7,Buraidah - Al Nakheel,EMP-1135,3.8,FALSE,Saudi
+EMP-1329,Robert,Al-Bishi,emp1329@jarir.com.sa,526039509,8/25/1991,Male,Quality Assurance,Quality Analyst,3/23/2015,22483.65,Master,11,Riyadh - Olaya,EMP-1355,4,TRUE,Pakistani
+EMP-1330,Dana,Al-Farsi,emp1330@jarir.com.sa,513510087,3/10/2012,Male,Quality Assurance,QA Inspector,7/21/2021,31453.86,High School,21,Riyadh - Granada,EMP-1110,2.9,TRUE,Saudi
+EMP-1331,Thomas,Al-Qahtani,emp1331@jarir.com.sa,595115311,11/15/2014,Male,Marketing,Digital Marketing Manager,11/22/2018,23244.64,Bachelor,1,Buraidah - Al Nakheel,EMP-1153,4.2,TRUE,Egyptian
+EMP-1332,William,Al-Shehri,emp1332@jarir.com.sa,524848448,7/22/1982,Female,Inventory,Inventory Clerk,11/5/2016,20006.88,Diploma,18,Riyadh - Granada,EMP-1261,4.2,TRUE,Filipino
+EMP-1333,Dana,Al-Bishi,emp1333@jarir.com.sa,510536119,5/15/1987,Male,Inventory,Inventory Clerk,9/4/2022,38212.68,Bachelor,21,Khobar - Corniche,EMP-1273,3,TRUE,Saudi
+EMP-1334,Thomas,Al-Shehri,emp1334@jarir.com.sa,583523663,2/22/1977,Female,Inventory,Warehouse Supervisor,12/15/2018,8919.86,High School,24,Riyadh - Granada,EMP-1041,4.4,TRUE,Egyptian
+EMP-1335,Khalid,Al-Dosari,emp1335@jarir.com.sa,581521971,10/12/1971,Male,IT Support,IT Manager,1/5/2019,24918.63,PhD,5,Abha - Al Saada,EMP-1283,4.2,FALSE,Indian
+EMP-1336,Fatima,Al-Farsi,emp1336@jarir.com.sa,550881812,1/25/2006,Female,Management,Regional Manager,5/27/2018,32840.13,Bachelor,18,Dammam - Al Faisaliyah,EMP-1016,3.3,FALSE,Filipino
+EMP-1337,Richard,Smith,emp1337@jarir.com.sa,553988944,5/10/2006,Female,Customer Service,Customer Service Rep,11/28/2024,37145.8,PhD,1,Buraidah - Al Nakheel,EMP-1016,4.3,FALSE,Pakistani
+EMP-1338,Huda,Khan,emp1338@jarir.com.sa,587297790,4/14/1985,Female,Management,Operations Director,2/18/2025,22568.31,PhD,18,Buraidah - Al Nakheel,EMP-1034,3,TRUE,Jordanian
+EMP-1339,Khalid,Al-Hassan,emp1339@jarir.com.sa,599030148,7/8/1988,Female,Human Resources,HR Manager,4/27/2015,7941.86,Bachelor,2,Jeddah - Tahlia,EMP-1166,3.9,TRUE,Saudi
+EMP-1340,Charles,Al-Ahmadi,emp1340@jarir.com.sa,593892371,3/12/2003,Female,Marketing,Brand Manager,8/8/2015,18362.85,Diploma,19,Riyadh - Olaya,EMP-1135,2.8,FALSE,Filipino
+EMP-1341,Khalid,Garcia,emp1341@jarir.com.sa,573138325,12/23/1980,Female,Management,Store Manager,1/25/2021,18224.66,High School,22,Medina - Quba,EMP-1158,2.7,TRUE,Saudi
+EMP-1342,Maha,Al-Harbi,emp1342@jarir.com.sa,598704428,10/21/1989,Male,Sales,Senior Sales Associate,6/25/2021,26154.97,High School,23,Dammam - Al Faisaliyah,EMP-1231,4,TRUE,Saudi
+EMP-1343,Abdullah,Garcia,emp1343@jarir.com.sa,555712549,10/16/2010,Female,Sales,Senior Sales Associate,4/25/2019,15795.77,Bachelor,7,Medina - Quba,EMP-1027,3.2,TRUE,Indian
+EMP-1344,Dana,Khan,emp1344@jarir.com.sa,540523068,9/28/2000,Male,Logistics,Logistics Coordinator,11/1/2016,40989.43,PhD,7,Jeddah - Tahlia,EMP-1278,3.8,TRUE,Jordanian
+EMP-1345,Reem,Al-Dosari,emp1345@jarir.com.sa,529561428,9/25/2006,Male,Sales,Senior Sales Associate,2/19/2020,14602.31,Master,8,Khobar - Corniche,EMP-1037,4.5,TRUE,Filipino
+EMP-1346,Huda,Garcia,emp1346@jarir.com.sa,550720556,6/4/1996,Male,Human Resources,Recruiter,6/7/2021,10514.65,Bachelor,9,Khobar - Corniche,EMP-1477,3.2,FALSE,Saudi
+EMP-1347,Maha,Miller,emp1347@jarir.com.sa,527910090,3/2/1989,Female,Finance,Financial Analyst,10/11/2019,14055.72,PhD,14,Jeddah - Tahlia,EMP-1125,3.7,TRUE,Saudi
+EMP-1348,Fatima,Al-Saud,emp1348@jarir.com.sa,559173662,10/27/1972,Female,Finance,Payroll Specialist,2/4/2022,24637.84,Bachelor,18,Khobar - Corniche,EMP-1494,4.2,FALSE,Saudi
+EMP-1349,Thomas,Al-Otaibi,emp1349@jarir.com.sa,584974810,9/2/1979,Male,Sales,Senior Sales Associate,9/8/2024,16339.58,Bachelor,15,Taif - Al Hawiyah,EMP-1303,3.1,TRUE,Egyptian
+EMP-1350,Sarah,Al-Saud,emp1350@jarir.com.sa,570857185,4/1/1986,Male,Human Resources,Recruiter,3/8/2019,6063.24,High School,8,Taif - Al Hawiyah,EMP-1241,3.3,TRUE,Indian
+EMP-1351,Maha,Al-Hassan,emp1351@jarir.com.sa,532882277,8/17/1997,Male,Sales,Key Account Manager,3/29/2017,31518.28,PhD,24,Riyadh - Granada,EMP-1129,4.4,FALSE,Saudi
+EMP-1352,Nora,Al-Dosari,emp1352@jarir.com.sa,518508782,7/10/1994,Male,Human Resources,HR Specialist,5/28/2017,37195.73,High School,7,Riyadh - Olaya,EMP-1398,4.4,FALSE,Filipino
+EMP-1353,Thomas,Al-Ahmadi,emp1353@jarir.com.sa,550397702,7/7/2016,Female,Human Resources,HR Manager,3/23/2015,20719.87,High School,13,Riyadh - Granada,EMP-1155,2.9,TRUE,Pakistani
+EMP-1354,Hassan,Al-Zahrani,emp1354@jarir.com.sa,540628968,3/29/2004,Female,Marketing,Marketing Coordinator,4/12/2022,9378.73,Bachelor,25,Medina - Quba,EMP-1135,2.7,TRUE,Indian
+EMP-1355,James,Al-Dosari,emp1355@jarir.com.sa,552434073,5/9/1992,Female,Finance,Accountant,6/9/2024,19749.75,High School,20,Dammam - Al Faisaliyah,EMP-1428,2.6,FALSE,Saudi
+EMP-1356,Ali,Al-Bishi,emp1356@jarir.com.sa,592888862,4/15/1990,Female,Management,Store Manager,7/15/2020,32961.36,Master,24,Medina - Quba,EMP-1286,5,FALSE,Egyptian
+EMP-1357,Sarah,Williams,emp1357@jarir.com.sa,571116821,7/28/1972,Female,Human Resources,Training Coordinator,9/1/2018,18480.85,Master,4,Mecca - Al Aziziyah,EMP-1326,3.3,TRUE,Egyptian
+EMP-1358,Faisal,Al-Harbi,emp1358@jarir.com.sa,591209396,11/24/1980,Female,Marketing,Brand Manager,10/8/2020,6332.55,High School,3,Tabuk - Prince Fahd,EMP-1206,4.4,TRUE,Saudi
+EMP-1359,Hassan,Al-Ghamdi,emp1359@jarir.com.sa,545269043,8/1/1972,Female,Customer Service,Customer Service Rep,2/7/2024,15740.9,Master,7,Khobar - Corniche,EMP-1260,3.3,TRUE,Jordanian
+EMP-1360,Reem,Johnson,emp1360@jarir.com.sa,588672377,12/22/1988,Female,Finance,Financial Analyst,5/9/2017,32735.44,High School,23,Buraidah - Al Nakheel,EMP-1162,2.8,FALSE,Jordanian
+EMP-1361,Rana,Garcia,emp1361@jarir.com.sa,568677680,2/1/1978,Female,Logistics,Logistics Coordinator,3/1/2025,14242.5,Diploma,23,Riyadh - Olaya,EMP-1038,2.8,TRUE,Egyptian
+EMP-1362,William,Al-Ahmadi,emp1362@jarir.com.sa,521714129,3/6/1999,Female,Logistics,Delivery Supervisor,12/21/2022,40338.83,Bachelor,10,Mecca - Al Aziziyah,EMP-1138,4.7,FALSE,Egyptian
+EMP-1363,Ali,Al-Ahmadi,emp1363@jarir.com.sa,598410455,10/22/1995,Male,Human Resources,Training Coordinator,7/21/2016,35119.43,High School,10,Buraidah - Al Nakheel,EMP-1284,3.8,TRUE,Indian
+EMP-1364,Dana,Al-Harbi,emp1364@jarir.com.sa,514820945,11/26/2001,Female,Quality Assurance,Quality Analyst,10/12/2021,43227.16,Master,19,Dammam - Al Faisaliyah,EMP-1131,2.8,TRUE,Indian
+EMP-1365,Yasser,Rodriguez,emp1365@jarir.com.sa,575589102,3/14/2007,Male,Marketing,Brand Manager,4/16/2017,11867.37,Master,21,Abha - Al Saada,EMP-1363,5,TRUE,Saudi
+EMP-1366,Khalid,Al-Mutairi,emp1366@jarir.com.sa,520152333,10/19/2013,Female,Customer Service,Customer Support Lead,10/23/2021,28129.42,Master,16,Jeddah - Tahlia,EMP-1200,3.6,TRUE,Saudi
+EMP-1367,Faisal,Al-Farsi,emp1367@jarir.com.sa,541193781,6/14/2016,Male,Management,Store Manager,7/8/2021,23432.84,High School,5,Abha - Al Saada,EMP-1299,3.5,TRUE,Saudi
+EMP-1368,Daniel,Al-Hassan,emp1368@jarir.com.sa,583942274,9/10/1990,Female,Sales,Senior Sales Associate,8/9/2022,10133.51,Master,2,Jeddah - Tahlia,EMP-1107,2.8,TRUE,Filipino
+EMP-1369,John,Garcia,emp1369@jarir.com.sa,578621185,3/6/1978,Male,Finance,Payroll Specialist,1/17/2024,21164.53,High School,23,Abha - Al Saada,EMP-1177,4.9,TRUE,Jordanian
+EMP-1370,Sarah,Al-Shehri,emp1370@jarir.com.sa,544143530,1/13/1983,Male,Customer Service,Customer Support Lead,3/12/2019,41257.73,Bachelor,14,Riyadh - Olaya,EMP-1135,4.3,TRUE,Jordanian
+EMP-1371,Fatima,Williams,emp1371@jarir.com.sa,551964277,5/24/1996,Male,Inventory,Stock Controller,1/28/2025,31438.45,Master,23,Jeddah - Red Sea Mall,EMP-1218,2.6,TRUE,Egyptian
+EMP-1372,Nora,Al-Bishi,emp1372@jarir.com.sa,575243528,6/3/1977,Female,IT Support,Network Engineer,3/10/2023,6257.28,Master,24,Dammam - Al Faisaliyah,EMP-1333,3.4,TRUE,Saudi
+EMP-1373,Lama,Al-Hassan,emp1373@jarir.com.sa,517205463,9/6/1993,Male,Human Resources,Training Coordinator,7/12/2020,17236.82,Master,4,Abha - Al Saada,EMP-1259,2.9,TRUE,Indian
+EMP-1374,Maha,Smith,emp1374@jarir.com.sa,554615278,7/14/1980,Male,Customer Service,Service Manager,7/18/2022,8294.77,Bachelor,3,Khobar - Corniche,EMP-1353,3.5,TRUE,Saudi
+EMP-1375,Faisal,Rodriguez,emp1375@jarir.com.sa,583802359,1/9/1995,Female,Marketing,Marketing Coordinator,3/12/2025,17702.65,High School,9,Riyadh - Granada,EMP-1370,4.9,TRUE,Jordanian
+EMP-1376,Mohammed,Al-Zahrani,emp1376@jarir.com.sa,519841316,5/17/1970,Male,Human Resources,Recruiter,3/11/2022,15383.06,Master,23,Tabuk - Prince Fahd,EMP-1463,4.7,FALSE,Jordanian
+EMP-1377,Hassan,Al-Rashid,emp1377@jarir.com.sa,576156416,7/4/1993,Male,Finance,Finance Manager,1/15/2015,24692.34,Bachelor,24,Tabuk - Prince Fahd,EMP-1456,4.5,TRUE,Indian
+EMP-1378,Dana,Khan,emp1378@jarir.com.sa,595929348,9/25/1996,Female,Finance,Finance Manager,10/9/2017,35072.69,Master,8,Jeddah - Tahlia,EMP-1088,3.5,FALSE,Filipino
+EMP-1379,Dana,Rodriguez,emp1379@jarir.com.sa,542734436,10/10/2005,Male,Finance,Financial Analyst,8/4/2021,25438.45,Master,11,Abha - Al Saada,EMP-1487,4,TRUE,Egyptian
+EMP-1380,David,Al-Malki,emp1380@jarir.com.sa,516393355,12/6/2009,Female,Management,General Manager,10/7/2021,34333.01,Diploma,17,Tabuk - Prince Fahd,EMP-1367,4.4,TRUE,Pakistani
+EMP-1381,Mohammed,Miller,emp1381@jarir.com.sa,547910427,12/25/1989,Female,Human Resources,HR Specialist,3/20/2025,31618.53,PhD,16,Abha - Al Saada,EMP-1295,3.7,TRUE,Saudi
+EMP-1382,Michael,Al-Malki,emp1382@jarir.com.sa,513060248,2/17/1997,Male,Inventory,Inventory Clerk,7/15/2022,4870.29,Diploma,20,Buraidah - Al Nakheel,EMP-1040,3.7,FALSE,Filipino
+EMP-1383,Aisha,Al-Hassan,emp1383@jarir.com.sa,510275089,1/15/2004,Female,Logistics,Transport Manager,1/25/2018,18008.18,Master,14,Dammam - Al Faisaliyah,EMP-1493,2.6,TRUE,Indian
+EMP-1384,Ali,Al-Ghamdi,emp1384@jarir.com.sa,589978786,1/8/2014,Female,Finance,Accountant,9/28/2019,18466.15,Bachelor,13,Jeddah - Red Sea Mall,EMP-1146,5,FALSE,Saudi
+EMP-1385,William,Al-Harbi,emp1385@jarir.com.sa,554999239,11/10/1987,Male,Management,General Manager,5/7/2018,6799.77,High School,21,Abha - Al Saada,EMP-1079,4.9,TRUE,Saudi
+EMP-1386,Daniel,Al-Bishi,emp1386@jarir.com.sa,532245339,7/30/2001,Male,Customer Service,Customer Support Lead,10/25/2021,28778.11,Master,0,Mecca - Al Aziziyah,EMP-1250,4.7,TRUE,Jordanian
+EMP-1387,Reem,Al-Farsi,emp1387@jarir.com.sa,567031100,11/17/2002,Female,Sales,Sales Representative,12/27/2022,16042.21,High School,24,Buraidah - Al Nakheel,EMP-1389,4.2,TRUE,Indian
+EMP-1388,Richard,Al-Shehri,emp1388@jarir.com.sa,597689160,6/4/1996,Female,Management,Regional Manager,9/11/2016,5665.6,Diploma,12,Mecca - Al Aziziyah,EMP-1213,4,TRUE,Indian
+EMP-1389,Rana,Al-Rashid,emp1389@jarir.com.sa,540133523,7/28/1995,Male,Logistics,Transport Manager,10/22/2018,16756.93,Diploma,19,Jeddah - Tahlia,EMP-1111,5,TRUE,Jordanian
+EMP-1390,Ali,Al-Malki,emp1390@jarir.com.sa,534843382,2/27/1996,Male,Quality Assurance,Compliance Officer,1/26/2017,13850.42,PhD,16,Jeddah - Red Sea Mall,EMP-1110,3.3,TRUE,Egyptian
+EMP-1391,Dana,Al-Farsi,emp1391@jarir.com.sa,577002622,1/10/1977,Female,Management,Store Manager,12/28/2023,14324.93,Master,13,Jeddah - Tahlia,EMP-1489,3.1,TRUE,Egyptian
+EMP-1392,Aisha,Al-Qahtani,emp1392@jarir.com.sa,598686864,5/3/2016,Female,Human Resources,Recruiter,7/27/2024,13616.61,Master,13,Taif - Al Hawiyah,EMP-1243,2.6,TRUE,Pakistani
+EMP-1393,Maha,Khan,emp1393@jarir.com.sa,591130654,4/28/1998,Female,Management,Operations Director,9/6/2016,37403.67,Master,21,Tabuk - Prince Fahd,EMP-1403,4.3,TRUE,Filipino
+EMP-1394,James,Al-Bishi,emp1394@jarir.com.sa,576446599,2/1/1991,Female,Human Resources,HR Manager,11/2/2016,5735.73,Diploma,2,Taif - Al Hawiyah,EMP-1427,3.8,TRUE,Saudi
+EMP-1395,Fatima,Smith,emp1395@jarir.com.sa,568973333,5/27/1987,Female,IT Support,IT Manager,10/16/2015,33553.28,Bachelor,18,Dammam - Al Faisaliyah,EMP-1081,4.4,TRUE,Saudi
+EMP-1396,David,Johnson,emp1396@jarir.com.sa,563640341,10/12/2016,Male,Inventory,Inventory Clerk,2/1/2020,5786.02,Master,18,Abha - Al Saada,EMP-1149,3.7,FALSE,Saudi
+EMP-1397,Khalid,Al-Shehri,emp1397@jarir.com.sa,547022767,1/29/1977,Female,IT Support,IT Manager,8/1/2017,43443.36,Master,14,Mecca - Al Aziziyah,EMP-1135,4.7,TRUE,Indian
+EMP-1398,Omar,Al-Ahmadi,emp1398@jarir.com.sa,569480937,12/10/2016,Male,Customer Service,Customer Support Lead,10/19/2018,13624.92,High School,5,Mecca - Al Aziziyah,EMP-1436,4.1,TRUE,Egyptian
+EMP-1399,Reem,Al-Hassan,emp1399@jarir.com.sa,523106362,8/20/1975,Female,Sales,Key Account Manager,12/26/2016,19407.17,Bachelor,12,Jeddah - Tahlia,EMP-1460,2.9,FALSE,Pakistani
+EMP-1400,Fatima,Brown,emp1400@jarir.com.sa,518018233,11/26/1999,Male,IT Support,System Administrator,2/1/2018,32158.1,High School,1,Jeddah - Red Sea Mall,EMP-1495,3.8,TRUE,Saudi
+EMP-1401,Daniel,Al-Zahrani,emp1401@jarir.com.sa,514666593,12/12/1980,Female,Finance,Payroll Specialist,1/7/2016,30670.91,Master,14,Jeddah - Tahlia,EMP-1384,2.7,TRUE,Saudi
+EMP-1402,Dana,Johnson,emp1402@jarir.com.sa,518965551,5/18/1978,Male,Logistics,Logistics Coordinator,12/18/2024,18049.49,Bachelor,23,Dammam - Al Faisaliyah,EMP-1072,3.7,TRUE,Jordanian
+EMP-1403,Richard,Al-Ahmadi,emp1403@jarir.com.sa,577883388,4/19/1975,Female,IT Support,IT Manager,10/15/2022,29237.7,High School,16,Abha - Al Saada,EMP-1135,2.7,TRUE,Saudi
+EMP-1404,Yasser,Rodriguez,emp1404@jarir.com.sa,588499182,11/17/1976,Female,Quality Assurance,QA Inspector,3/15/2015,34571.02,Bachelor,20,Jeddah - Red Sea Mall,EMP-1160,4.9,TRUE,Pakistani
+EMP-1405,Dana,Al-Saud,emp1405@jarir.com.sa,518672088,5/24/2009,Male,Inventory,Inventory Manager,1/31/2015,27017.3,Bachelor,3,Khobar - Corniche,EMP-1157,5,FALSE,Saudi
+EMP-1406,Omar,Johnson,emp1406@jarir.com.sa,564718569,12/14/2016,Female,Finance,Finance Manager,1/31/2019,41232.45,Bachelor,9,Tabuk - Prince Fahd,EMP-1135,4.9,FALSE,Saudi
+EMP-1407,Sarah,Miller,emp1407@jarir.com.sa,532461522,9/5/1970,Female,Management,Store Manager,5/14/2018,13591.08,Master,12,Taif - Al Hawiyah,EMP-1450,4.6,TRUE,Saudi
+EMP-1408,Aisha,Al-Harbi,emp1408@jarir.com.sa,532619759,6/15/2015,Female,Sales,Sales Manager,9/8/2015,21023.45,Diploma,7,Abha - Al Saada,EMP-1117,4.1,TRUE,Saudi
+EMP-1409,David,Al-Ahmadi,emp1409@jarir.com.sa,567954459,10/9/1981,Female,Sales,Sales Representative,5/8/2019,20545.73,Master,8,Riyadh - Granada,EMP-1147,4.6,FALSE,Jordanian
+EMP-1410,Sultan,Al-Malki,emp1410@jarir.com.sa,534076901,8/15/1986,Female,Management,Store Manager,6/8/2020,37637.88,Diploma,6,Taif - Al Hawiyah,EMP-1448,2.6,FALSE,Pakistani
+EMP-1411,Reem,Rodriguez,emp1411@jarir.com.sa,596684528,5/9/1981,Male,Logistics,Logistics Coordinator,3/25/2018,25673.76,Bachelor,1,Mecca - Al Aziziyah,EMP-1386,3.3,TRUE,Filipino
+EMP-1412,Lama,Jones,emp1412@jarir.com.sa,511797100,2/18/1974,Female,Sales,Sales Representative,8/14/2018,20428.68,Master,1,Jeddah - Tahlia,EMP-1006,4.5,TRUE,Saudi
+EMP-1413,James,Al-Shehri,emp1413@jarir.com.sa,556216375,10/20/2008,Male,Quality Assurance,Quality Analyst,9/25/2020,32657.38,PhD,25,Buraidah - Al Nakheel,EMP-1402,3,TRUE,Indian
+EMP-1414,John,Al-Saud,emp1414@jarir.com.sa,570432135,4/1/2007,Female,IT Support,IT Manager,11/8/2020,42560.78,Master,8,Dammam - Al Faisaliyah,EMP-1135,3,TRUE,Saudi
+EMP-1415,Aisha,Al-Dosari,emp1415@jarir.com.sa,560402147,1/28/1990,Male,Finance,Financial Analyst,6/7/2016,33152.32,High School,1,Mecca - Al Aziziyah,EMP-1135,4.6,FALSE,Egyptian
+EMP-1416,Khalid,Al-Ghamdi,emp1416@jarir.com.sa,597201362,9/9/1976,Male,Finance,Accountant,5/22/2016,25216.85,High School,24,Abha - Al Saada,EMP-1089,2.8,TRUE,Saudi
+EMP-1417,Huda,Al-Ghamdi,emp1417@jarir.com.sa,553355618,9/8/1973,Male,Finance,Payroll Specialist,3/14/2016,8723.75,PhD,14,Abha - Al Saada,EMP-1135,4.9,TRUE,Egyptian
+EMP-1418,Khalid,Al-Saud,emp1418@jarir.com.sa,554369126,10/30/1970,Female,IT Support,IT Technician,12/29/2024,26891.96,Master,22,Taif - Al Hawiyah,EMP-1472,4.6,FALSE,Egyptian
+EMP-1419,Lama,Johnson,emp1419@jarir.com.sa,578902138,10/27/1981,Male,Finance,Payroll Specialist,6/25/2015,26907.95,Bachelor,10,Mecca - Al Aziziyah,EMP-1154,3.4,TRUE,Saudi
+EMP-1420,Nora,Al-Saud,emp1420@jarir.com.sa,520697996,4/7/1995,Female,Inventory,Stock Controller,8/23/2023,44555.32,PhD,19,Dammam - Al Faisaliyah,EMP-1450,4.1,TRUE,Indian
+EMP-1421,Reem,Al-Zahrani,emp1421@jarir.com.sa,589306948,12/18/1997,Female,Logistics,Transport Manager,6/26/2024,10879.32,PhD,22,Taif - Al Hawiyah,EMP-1397,3.7,TRUE,Saudi
+EMP-1422,Ali,Al-Hassan,emp1422@jarir.com.sa,565150489,3/11/2014,Male,IT Support,IT Technician,3/24/2025,6932.09,Bachelor,10,Abha - Al Saada,EMP-1281,3.5,TRUE,Indian
+EMP-1423,David,Rodriguez,emp1423@jarir.com.sa,553715959,2/10/1990,Female,Sales,Sales Representative,8/15/2024,15936.1,Diploma,18,Khobar - Corniche,EMP-1077,4.2,TRUE,Indian
+EMP-1424,James,Al-Rashid,emp1424@jarir.com.sa,557464534,7/17/2001,Female,Human Resources,Training Coordinator,6/16/2022,36851.53,Master,3,Medina - Quba,EMP-1071,4.3,FALSE,Saudi
+EMP-1425,Huda,Rodriguez,emp1425@jarir.com.sa,547715779,7/1/2002,Female,Human Resources,HR Specialist,4/21/2021,21621.06,Diploma,0,Abha - Al Saada,EMP-1135,4,FALSE,Filipino
+EMP-1426,Fatima,Davis,emp1426@jarir.com.sa,519182509,7/3/1994,Male,Human Resources,Recruiter,2/16/2025,34534.58,Master,11,Taif - Al Hawiyah,EMP-1135,4.9,TRUE,Filipino
+EMP-1427,David,Garcia,emp1427@jarir.com.sa,552306953,7/23/2008,Male,Human Resources,Recruiter,10/23/2016,29174.57,PhD,6,Abha - Al Saada,EMP-1329,2.9,TRUE,Jordanian
+EMP-1428,John,Khan,emp1428@jarir.com.sa,550619844,11/23/2016,Male,Human Resources,Recruiter,7/9/2024,16715.06,Bachelor,18,Buraidah - Al Nakheel,EMP-1430,2.7,TRUE,Filipino
+EMP-1429,Maha,Brown,emp1429@jarir.com.sa,521357646,10/18/2016,Male,Human Resources,HR Manager,3/29/2015,24650.56,Diploma,7,Taif - Al Hawiyah,EMP-1327,3.5,FALSE,Jordanian
+EMP-1430,John,Rodriguez,emp1430@jarir.com.sa,576536718,12/22/1993,Female,Quality Assurance,Compliance Officer,11/2/2024,20481.8,PhD,3,Jeddah - Red Sea Mall,EMP-1277,4.8,TRUE,Jordanian
+EMP-1431,Nora,Jones,emp1431@jarir.com.sa,531006728,10/8/1983,Male,Finance,Accountant,7/1/2024,13778.26,Bachelor,14,Taif - Al Hawiyah,EMP-1355,3.5,FALSE,Indian
+EMP-1432,Dana,Brown,emp1432@jarir.com.sa,518234251,8/23/1976,Male,Human Resources,HR Specialist,12/2/2015,20001.86,Bachelor,21,Dammam - Al Faisaliyah,EMP-1438,3,TRUE,Egyptian
+EMP-1433,James,Miller,emp1433@jarir.com.sa,553826182,2/10/2010,Female,Management,General Manager,4/26/2023,8320.61,Bachelor,5,Tabuk - Prince Fahd,EMP-1035,4.8,FALSE,Filipino
+EMP-1434,Abdullah,Johnson,emp1434@jarir.com.sa,586611813,7/26/1976,Male,Management,Operations Director,2/9/2015,38315.27,Master,1,Dammam - Al Faisaliyah,EMP-1353,3.7,TRUE,Pakistani
+EMP-1435,Sarah,Al-Hassan,emp1435@jarir.com.sa,553244411,12/13/1999,Female,Inventory,Warehouse Supervisor,9/25/2024,24682.67,PhD,13,Khobar - Corniche,EMP-1283,4.7,TRUE,Filipino
+EMP-1436,David,Al-Dosari,emp1436@jarir.com.sa,594459628,5/15/2006,Female,Human Resources,HR Specialist,5/18/2021,29839.13,Bachelor,14,Jeddah - Tahlia,EMP-1135,3.6,TRUE,Saudi
+EMP-1437,Reem,Khan,emp1437@jarir.com.sa,512591567,9/25/2010,Female,Marketing,Digital Marketing Manager,3/11/2015,41896.16,Diploma,10,Buraidah - Al Nakheel,EMP-1273,3.2,TRUE,Jordanian
+EMP-1438,John,Al-Rashid,emp1438@jarir.com.sa,591243739,10/12/1994,Male,IT Support,IT Manager,10/4/2019,10160.77,PhD,1,Abha - Al Saada,EMP-1135,4.4,TRUE,Filipino
+EMP-1439,Fatima,Miller,emp1439@jarir.com.sa,559530989,8/22/2003,Male,Finance,Payroll Specialist,4/15/2021,32216.71,High School,15,Abha - Al Saada,EMP-1135,2.9,TRUE,Saudi
+EMP-1440,Daniel,Johnson,emp1440@jarir.com.sa,523472996,6/2/1993,Female,Logistics,Delivery Supervisor,6/22/2020,43785.2,Master,14,Medina - Quba,EMP-1088,4.6,FALSE,Filipino
+EMP-1441,David,Al-Qahtani,emp1441@jarir.com.sa,580912742,5/2/1982,Female,Human Resources,HR Manager,5/24/2019,38387.51,Master,19,Khobar - Corniche,EMP-1229,2.6,TRUE,Saudi
+EMP-1442,Daniel,Jones,emp1442@jarir.com.sa,512104916,9/29/1984,Male,Quality Assurance,Quality Analyst,11/3/2022,38812.4,Master,12,Taif - Al Hawiyah,EMP-1098,3.5,FALSE,Indian
+EMP-1443,Rana,Johnson,emp1443@jarir.com.sa,511741560,8/12/2003,Male,Marketing,Marketing Specialist,10/1/2023,32031.82,Bachelor,6,Medina - Quba,EMP-1135,3.7,TRUE,Saudi
+EMP-1444,Richard,Al-Otaibi,emp1444@jarir.com.sa,592946600,12/14/1994,Female,Customer Service,Customer Support Lead,2/4/2016,40525.38,Bachelor,10,Jeddah - Tahlia,EMP-1102,4.9,TRUE,Indian
+EMP-1445,Ali,Al-Rashid,emp1445@jarir.com.sa,552532330,6/10/1980,Female,IT Support,IT Technician,4/13/2016,26014.71,High School,24,Jeddah - Red Sea Mall,EMP-1212,2.9,FALSE,Saudi
+EMP-1446,David,Al-Ahmadi,emp1446@jarir.com.sa,596089871,4/8/2019,Male,Management,Regional Manager,4/29/2016,33144.19,Diploma,8,Taif - Al Hawiyah,EMP-1130,4.6,FALSE,Saudi
+EMP-1447,Ahmed,Al-Farsi,emp1447@jarir.com.sa,520168626,11/5/1995,Female,Sales,Sales Representative,11/13/2015,32949.38,Bachelor,6,Taif - Al Hawiyah,EMP-1263,3.6,FALSE,Jordanian
+EMP-1448,Thomas,Al-Shehri,emp1448@jarir.com.sa,517122606,10/21/1974,Male,Human Resources,Training Coordinator,7/22/2021,17766.28,Diploma,22,Dammam - Al Faisaliyah,EMP-1408,2.6,TRUE,Indian
+EMP-1449,Omar,Al-Shehri,emp1449@jarir.com.sa,599709363,4/8/1980,Male,Inventory,Warehouse Supervisor,12/30/2020,6796.42,PhD,14,Buraidah - Al Nakheel,EMP-1495,4.7,TRUE,Jordanian
+EMP-1450,William,Davis,emp1450@jarir.com.sa,551333370,12/14/2004,Female,Sales,Sales Representative,7/19/2016,39005.54,High School,20,Riyadh - Olaya,EMP-1201,4.8,TRUE,Jordanian
+EMP-1451,Nora,Jones,emp1451@jarir.com.sa,592378108,7/15/1990,Female,IT Support,IT Manager,10/11/2016,41455.47,Bachelor,16,Buraidah - Al Nakheel,EMP-1354,3.5,TRUE,Saudi
+EMP-1452,Sarah,Al-Zahrani,emp1452@jarir.com.sa,578697964,11/19/2016,Male,Sales,Key Account Manager,5/5/2020,36381.71,High School,4,Tabuk - Prince Fahd,EMP-1356,2.9,TRUE,Egyptian
+EMP-1453,Charles,Al-Shehri,emp1453@jarir.com.sa,569300407,12/21/2018,Male,Logistics,Transport Manager,11/19/2019,44095.28,Bachelor,9,Riyadh - Olaya,EMP-1153,2.8,TRUE,Indian
+EMP-1454,Faisal,Al-Ghamdi,emp1454@jarir.com.sa,559276284,10/23/2013,Male,IT Support,IT Technician,10/24/2024,34838.2,Master,20,Medina - Quba,EMP-1334,2.9,TRUE,Saudi
+EMP-1455,Khalid,Davis,emp1455@jarir.com.sa,567528333,5/10/1986,Female,Management,Store Manager,3/6/2020,22119.99,Master,19,Tabuk - Prince Fahd,EMP-1055,3.7,TRUE,Indian
+EMP-1456,Dana,Al-Ghamdi,emp1456@jarir.com.sa,536902960,1/25/1992,Male,Marketing,Brand Manager,4/26/2023,44364.31,Bachelor,19,Riyadh - Olaya,EMP-1166,2.6,TRUE,Filipino
+EMP-1457,Richard,Al-Rashid,emp1457@jarir.com.sa,546230809,4/23/1999,Female,Customer Service,Service Manager,10/18/2016,15615.76,Master,8,Dammam - Al Faisaliyah,EMP-1068,3.2,TRUE,Saudi
+EMP-1458,Richard,Brown,emp1458@jarir.com.sa,578900058,9/18/1988,Male,Logistics,Logistics Coordinator,7/27/2020,37965.51,Master,7,Dammam - Al Faisaliyah,EMP-1146,2.6,FALSE,Filipino
+EMP-1459,Huda,Al-Qahtani,emp1459@jarir.com.sa,528315348,2/13/1992,Female,Customer Service,Customer Support Lead,8/8/2020,4373.34,Master,8,Tabuk - Prince Fahd,EMP-1102,3.6,TRUE,Saudi
+EMP-1460,John,Al-Qahtani,emp1460@jarir.com.sa,561788090,6/13/1981,Female,Finance,Finance Manager,5/1/2019,12895.44,Bachelor,6,Dammam - Al Faisaliyah,EMP-1135,4.9,FALSE,Saudi
+EMP-1461,Thomas,Al-Saud,emp1461@jarir.com.sa,516552841,6/27/1984,Female,Management,Operations Director,1/4/2017,22769.44,Master,15,Tabuk - Prince Fahd,EMP-1135,2.8,TRUE,Saudi
+EMP-1462,Khalid,Al-Malki,emp1462@jarir.com.sa,546705697,2/18/1980,Male,Marketing,Brand Manager,2/28/2019,14313.48,Bachelor,24,Mecca - Al Aziziyah,EMP-1218,3,TRUE,Saudi
+EMP-1463,Rana,Johnson,emp1463@jarir.com.sa,550642715,3/14/1986,Male,Sales,Sales Representative,4/25/2018,27390.06,High School,3,Abha - Al Saada,EMP-1202,5,TRUE,Egyptian
+EMP-1464,Michael,Al-Farsi,emp1464@jarir.com.sa,516082729,12/12/2010,Male,Quality Assurance,Compliance Officer,7/8/2018,9557.49,High School,9,Jeddah - Tahlia,EMP-1135,2.5,TRUE,Egyptian
+EMP-1465,Daniel,Jones,emp1465@jarir.com.sa,560368267,10/5/2011,Male,Human Resources,HR Manager,9/23/2020,13388.22,Master,1,Khobar - Corniche,EMP-1248,3.7,TRUE,Saudi
+EMP-1466,Rana,Al-Dosari,emp1466@jarir.com.sa,519942336,5/17/2018,Female,IT Support,IT Manager,9/23/2015,28937.81,Bachelor,24,Jeddah - Tahlia,EMP-1071,2.9,TRUE,Saudi
+EMP-1467,Reem,Al-Malki,emp1467@jarir.com.sa,541298239,4/13/2018,Female,Human Resources,HR Specialist,8/17/2020,4953.87,PhD,12,Dammam - Al Faisaliyah,EMP-1231,3.7,TRUE,Filipino
+EMP-1468,David,Davis,emp1468@jarir.com.sa,584314324,5/29/1982,Male,Quality Assurance,QA Inspector,6/7/2018,19118.93,Bachelor,20,Jeddah - Red Sea Mall,EMP-1244,3.1,TRUE,Indian
+EMP-1469,James,Davis,emp1469@jarir.com.sa,511115575,6/7/1982,Female,Sales,Sales Representative,5/2/2020,38714.51,High School,9,Medina - Quba,EMP-1184,3.8,TRUE,Indian
+EMP-1470,Maha,Rodriguez,emp1470@jarir.com.sa,578028736,10/31/1995,Female,Sales,Sales Representative,2/16/2016,33589.85,Bachelor,9,Medina - Quba,EMP-1492,3,TRUE,Jordanian
+EMP-1471,Mohammed,Davis,emp1471@jarir.com.sa,530866994,5/14/1974,Male,Logistics,Transport Manager,1/30/2021,41359.91,Bachelor,1,Jeddah - Tahlia,EMP-1179,3.7,FALSE,Filipino
+EMP-1472,Ahmed,Al-Qahtani,emp1472@jarir.com.sa,599611947,8/16/2008,Male,Finance,Finance Manager,5/23/2024,37271.76,Bachelor,21,Riyadh - Granada,EMP-1407,2.8,FALSE,Egyptian
+EMP-1473,Thomas,Al-Malki,emp1473@jarir.com.sa,581070102,4/28/2015,Female,Marketing,Marketing Coordinator,4/14/2016,22550.88,Master,0,Mecca - Al Aziziyah,EMP-1184,4.3,TRUE,Saudi
+EMP-1474,Daniel,Brown,emp1474@jarir.com.sa,543808529,8/3/1973,Male,Inventory,Inventory Clerk,6/2/2022,43239.16,Bachelor,22,Tabuk - Prince Fahd,EMP-1364,4.8,TRUE,Indian
+EMP-1475,Sarah,Jones,emp1475@jarir.com.sa,552101400,4/13/2003,Male,Customer Service,Customer Service Rep,5/10/2025,39904.43,Master,16,Jeddah - Red Sea Mall,EMP-1135,4.2,TRUE,Pakistani
+EMP-1476,Nora,Jones,emp1476@jarir.com.sa,577040676,8/26/1972,Male,IT Support,Network Engineer,10/25/2016,28781.74,PhD,23,Riyadh - Granada,EMP-1185,3.5,TRUE,Saudi
+EMP-1477,Michael,Al-Mutairi,emp1477@jarir.com.sa,584888977,3/20/2003,Female,Sales,Sales Representative,7/3/2021,30955.72,Master,19,Buraidah - Al Nakheel,EMP-1227,4.8,FALSE,Indian
+EMP-1478,Mohammed,Al-Dosari,emp1478@jarir.com.sa,549926275,10/6/2011,Male,Finance,Payroll Specialist,11/21/2019,42531.25,PhD,4,Jeddah - Red Sea Mall,EMP-1135,3.1,TRUE,Saudi
+EMP-1479,Thomas,Smith,emp1479@jarir.com.sa,553225089,8/17/1993,Female,Customer Service,Customer Service Rep,2/6/2015,25024.5,High School,3,Jeddah - Tahlia,EMP-1065,2.7,FALSE,Indian
+EMP-1480,William,Johnson,emp1480@jarir.com.sa,589367418,11/13/2018,Female,Inventory,Inventory Clerk,7/28/2015,5448.68,High School,9,Medina - Quba,EMP-1416,4.3,TRUE,Jordanian
+EMP-1481,Maha,Al-Zahrani,emp1481@jarir.com.sa,570025105,12/6/1972,Male,Logistics,Delivery Supervisor,6/26/2018,30097.27,PhD,21,Dammam - Al Faisaliyah,EMP-1032,2.8,FALSE,Pakistani
+EMP-1482,Robert,Al-Rashid,emp1482@jarir.com.sa,556118264,6/24/1977,Female,Logistics,Logistics Coordinator,4/9/2018,8357.52,Diploma,1,Tabuk - Prince Fahd,EMP-1395,4.8,FALSE,Saudi
+EMP-1483,Robert,Al-Saud,emp1483@jarir.com.sa,571546018,3/28/1993,Female,Marketing,Brand Manager,1/23/2019,43216.31,High School,1,Abha - Al Saada,EMP-1184,3.3,FALSE,Saudi
+EMP-1484,Mohammed,Rodriguez,emp1484@jarir.com.sa,535064473,1/4/1999,Female,Management,General Manager,6/30/2022,26570.77,PhD,23,Riyadh - Olaya,EMP-1046,3,TRUE,Saudi
+EMP-1485,William,Jones,emp1485@jarir.com.sa,587629454,6/22/2002,Male,Management,Regional Manager,4/4/2023,22980.53,High School,20,Riyadh - Granada,EMP-1027,4.2,FALSE,Indian
+EMP-1486,Yasser,Al-Harbi,emp1486@jarir.com.sa,547238526,6/9/2013,Male,Human Resources,Recruiter,4/4/2025,11947.98,High School,9,Medina - Quba,EMP-1279,4.7,TRUE,Saudi
+EMP-1487,Rana,Al-Ghamdi,emp1487@jarir.com.sa,581918260,12/4/1996,Male,Human Resources,Recruiter,1/3/2018,16461.29,PhD,8,Buraidah - Al Nakheel,EMP-1120,4.4,TRUE,Saudi
+EMP-1488,Khalid,Rodriguez,emp1488@jarir.com.sa,531958948,1/23/1999,Female,Human Resources,HR Manager,2/23/2021,27506.15,Master,4,Jeddah - Tahlia,EMP-1245,2.9,TRUE,Pakistani
+EMP-1489,David,Rodriguez,emp1489@jarir.com.sa,561309000,9/9/1972,Female,IT Support,IT Manager,1/14/2015,44828.72,Diploma,13,Abha - Al Saada,EMP-1135,2.6,FALSE,Saudi
+EMP-1490,Omar,Jones,emp1490@jarir.com.sa,516588633,7/2/1992,Female,Quality Assurance,Quality Analyst,1/28/2025,18775.46,Bachelor,24,Abha - Al Saada,EMP-1401,4.7,TRUE,Saudi
+EMP-1491,Michael,Al-Otaibi,emp1491@jarir.com.sa,555860441,8/20/2012,Female,IT Support,System Administrator,11/17/2018,7237.11,Bachelor,6,Buraidah - Al Nakheel,EMP-1375,2.9,FALSE,Saudi
+EMP-1492,James,Al-Harbi,emp1492@jarir.com.sa,593582356,10/11/1989,Female,Logistics,Logistics Coordinator,11/11/2019,31781.39,PhD,19,Riyadh - Granada,EMP-1323,4.6,TRUE,Saudi
+EMP-1493,Mohammed,Davis,emp1493@jarir.com.sa,587283074,12/15/2018,Female,Marketing,Marketing Specialist,11/24/2017,9874.07,PhD,2,Dammam - Al Faisaliyah,EMP-1175,4.6,FALSE,Pakistani
+EMP-1494,James,Jones,emp1494@jarir.com.sa,581828096,7/14/1983,Male,Quality Assurance,Compliance Officer,6/29/2020,34143.51,Bachelor,8,Riyadh - Granada,EMP-1402,3.4,TRUE,Jordanian
+EMP-1495,Huda,Al-Hassan,emp1495@jarir.com.sa,596983811,1/22/2002,Female,Management,General Manager,10/11/2022,15807.03,Master,22,Tabuk - Prince Fahd,EMP-1340,3.7,FALSE,Jordanian
+EMP-1496,Hassan,Al-Rashid,emp1496@jarir.com.sa,569009764,5/31/1976,Female,Marketing,Marketing Coordinator,10/6/2024,4516.17,Master,18,Riyadh - Olaya,EMP-1317,4,TRUE,Indian
+EMP-1497,James,Al-Ahmadi,emp1497@jarir.com.sa,586429628,6/12/1971,Female,Human Resources,Recruiter,6/29/2023,5014.01,Bachelor,1,Riyadh - Granada,EMP-1115,4.9,TRUE,Saudi
+EMP-1498,Dana,Al-Farsi,emp1498@jarir.com.sa,563288721,11/15/1973,Male,Management,General Manager,9/8/2017,28307.59,Master,19,Buraidah - Al Nakheel,EMP-1162,3,TRUE,Filipino
+EMP-1499,John,Rodriguez,emp1499@jarir.com.sa,533825264,12/24/2010,Female,Quality Assurance,QA Inspector,5/28/2015,36396.78,Master,12,Medina - Quba,EMP-1135,5,TRUE,Saudi
+EMP-1500,William,Al-Ghamdi,emp1500@jarir.com.sa,515512035,2/18/1990,Male,Human Resources,Training Coordinator,3/26/2019,5400.25,High School,9,Mecca - Al Aziziyah,EMP-1485,4.3,TRUE,Filipino
